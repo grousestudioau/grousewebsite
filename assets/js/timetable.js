@@ -57,14 +57,18 @@
         head.appendChild(when);
         box.appendChild(head);
         list = el("ul", "tt-list");
+        list.setAttribute("role", "list"); // Safari drops list semantics from an unstyled list without it
         box.appendChild(list);
       }
       var row = el("li", r.is_cancelled ? "tt-row tt-row--cancelled" : "tt-row");
       row.appendChild(el("span", "tt-time", r.time_label));
       row.appendChild(el("span", "tt-name", r.class_name));
-      if (showCoach && r.coach) row.appendChild(el("span", "tt-coach", r.coach));
-      if (r.is_cancelled) row.appendChild(el("span", "tt-flag tt-flag--cancelled", "Cancelled"));
-      else if (r.is_full && showFull) row.appendChild(el("span", "tt-flag", "Full"));
+      // Coach and flag share one span, so on a phone they wrap as one line under the name.
+      var meta = el("span", "tt-meta");
+      if (showCoach && r.coach) meta.appendChild(el("span", "tt-coach", r.coach));
+      if (r.is_cancelled) meta.appendChild(el("span", "tt-flag tt-flag--cancelled", "Cancelled"));
+      else if (r.is_full && showFull) meta.appendChild(el("span", "tt-flag", "Full"));
+      if (meta.firstChild) row.appendChild(meta);
       list.appendChild(row);
     }
   }
