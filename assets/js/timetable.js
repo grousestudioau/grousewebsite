@@ -1,20 +1,24 @@
-/* timetable.js 1. Draws web_timetable_v1 into [data-timetable]. No sign-in, nothing private. */
+/* timetable.js 2. Draws web_timetable_v2 into [data-timetable]. No sign-in, nothing private. */
 /*
   Drop-in:
     <div class="tt" data-timetable data-brand="grouse" data-days="7">
       <noscript><p class="tt-note">The weekly times are below.</p></noscript>
     </div>
-    <script defer src="/assets/js/timetable.js?v=1"></script>
+    <script defer src="/assets/js/timetable.js?v=2"></script>
 
-  Options on the box: data-days (1 to 14, default 7), data-coach="hide", data-full="hide".
-  The function only ever gains columns, so this file keeps working with a newer database.
-  Change the ?v= number in the same commit as this file.
+  Options on the box: data-days (1 to 14, default 7), data-coach="hide", data-full="hide",
+  data-spots="hide" (no "2 spots left").
+  v2 is v1 plus spots_left: 1, 2 or 3 on a class with that many places left, otherwise null.
+  If the database answers v2 with an error (it isn't there yet), the same request goes to v1,
+  which has no spots. Each version only ever gains columns, so this file keeps working with a
+  newer database. Change the ?v= number in the same commit as this file.
   The key is Supabase's publishable key, which is public by design: grants and RLS are the guard.
   If that key is ever rotated, this file needs the new one.
 */
 (function () {
   "use strict";
-  var API = "https://icayzculdzwstwxesvbx.supabase.co/rest/v1/rpc/web_timetable_v1";
+  var RPC = "https://icayzculdzwstwxesvbx.supabase.co/rest/v1/rpc/";
+  var FUNCS = ["web_timetable_v2", "web_timetable_v1"]; // newest first
   var KEY = "sb_publishable_r1ce5RN48NUsgDyPdxkP_Q_U8Xwu_BC";
   var WAIT_MS = 8000;
   var LOADING = "Loading the timetable.";
@@ -40,6 +44,7 @@
   function draw(box, rows, days) {
     var showCoach = box.getAttribute("data-coach") !== "hide";
     var showFull = box.getAttribute("data-full") !== "hide";
+    var showSpots = box.getAttribute("data-spots") !== "hide";
     box.textContent = "";
     if (!rows.length) {
       say(box, days === 1 ? "No classes on the timetable today."
@@ -67,7 +72,9 @@
       var meta = el("span", "tt-meta");
       if (showCoach && r.coach) meta.appendChild(el("span", "tt-coach", r.coach));
       if (r.is_cancelled) meta.appendChild(el("span", "tt-flag tt-flag--cancelled", "Cancelled"));
-      else if (r.is_full && showFull) meta.appendChild(el("span", "tt-flag", "Full"));
+      else if (r.is_full) { if (showFull) meta.appendChild(el("span", "tt-flag", "Full")); }
+      else if (showSpots && (r.spots_left === 1 || r.spots_left === 2 || r.spots_left === 3))
+        meta.appendChild(el("span", "tt-flag", r.spots_left === 1 ? "1 spot left" : r.spots_left + " spots left"));
       if (meta.firstChild) row.appendChild(meta);
       list.appendChild(row);
     }
@@ -87,15 +94,20 @@
     // A plain setTimeout: the abort-signal timeout helper is missing on iPhones before Safari 16.
     // After 8 s the box says the timetable didn't load; an answer that comes later still draws.
     var timer = setTimeout(fail, WAIT_MS);
-    fetch(API, {
-      method: "POST",
-      headers: { apikey: KEY, "Content-Type": "application/json" },
-      body: JSON.stringify({ p_brand: box.getAttribute("data-brand") || "grouse", p_days: days })
-    })
-      .then(function (res) {
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        return res.json();
-      })
+    var body = JSON.stringify({ p_brand: box.getAttribute("data-brand") || "grouse", p_days: days });
+    // v2 first; an error answer from it (not there yet) asks v1. No answer at all isn't retried.
+    function ask(i) {
+      return fetch(RPC + FUNCS[i], {
+        method: "POST",
+        headers: { apikey: KEY, "Content-Type": "application/json" },
+        body: body
+      }).then(function (res) {
+        if (res.ok) return res.json();
+        if (i + 1 < FUNCS.length) return ask(i + 1);
+        throw new Error("HTTP " + res.status);
+      });
+    }
+    ask(0)
       .then(function (rows) {
         if (!Array.isArray(rows)) throw new Error("not a list");
         clearTimeout(timer);
