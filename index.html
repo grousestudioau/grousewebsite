@@ -540,7 +540,10 @@ footer a:hover { color: var(--paper); }
 <section class="hero" data-leg="Setting out" data-dark>
   <div class="photo"><img fetchpriority="high" width="2000" height="1333" decoding="async" src="{{ site.baseurl }}/wp-content/uploads/2026/07/hero-frontage.jpg" srcset="{{ site.baseurl }}/wp-content/uploads/2026/07/hero-frontage-640w.jpg 640w, {{ site.baseurl }}/wp-content/uploads/2026/07/hero-frontage-1080w.jpg 1080w, {{ site.baseurl }}/wp-content/uploads/2026/07/hero-frontage-1600w.jpg 1600w, {{ site.baseurl }}/wp-content/uploads/2026/07/hero-frontage.jpg 2000w" sizes="(max-width: 767px) 390px, 1440px" alt="The Grouse Studio building in Hawthorn East"></div>
   <div class="video" aria-hidden="true">
-    <video id="hero-video" data-src="{{ site.baseurl }}/wp-content/uploads/2026/07/hero-loop.mp4" muted loop playsinline preload="none"></video>
+    <video id="hero-video" muted loop playsinline preload="none">
+      <source data-src="{{ site.baseurl }}/wp-content/uploads/2026/07/hero-loop.webm" type="video/webm">
+      <source data-src="{{ site.baseurl }}/wp-content/uploads/2026/07/hero-loop.mp4" type="video/mp4">
+    </video>
   </div>
   <div class="shade"></div>
   <div class="inner">
@@ -752,13 +755,15 @@ footer a:hover { color: var(--paper); }
   /* ---------- hero video ---------- */
   const v = document.getElementById('hero-video');
   if (v) {
-    /* Desktop only: phones keep the photo and skip the 6 MB download. */
+    /* Desktop only: phones keep the photo and skip the download (WebM 3 MB, MP4 6 MB fallback). */
     const wide = window.matchMedia('(min-width: 900px)').matches;
     const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const saver = navigator.connection && navigator.connection.saveData;
-    if (wide && !still && !saver && v.dataset.src) {
+    const srcs = v.querySelectorAll('source[data-src]');
+    if (wide && !still && !saver && srcs.length) {
       v.addEventListener('playing', () => v.classList.add('playing'), { once: true });
-      v.src = v.dataset.src;
+      srcs.forEach(s => { s.src = s.dataset.src; });
+      v.load();
       v.play().catch(() => {});
     }
   }
