@@ -28,7 +28,10 @@ for its own sake. The page is a field instrument, not a brochure.
 | `--slate-light` | `#98a5b3` | Captions, meta. |
 | `--hairline` | `rgba(45,48,71,0.14)` | Borders, dividers. Alpha, not solid. |
 
-Navy is the base, orange is the accent, paper is breathing room. Orange draws the
+Navy is the base, orange is the accent, paper is breathing room. One orange only,
+`#ff6633`, on light grounds too (Josh, 23 Dec 2026: no darker contrast orange for
+text). It is 2.6:1 on paper, so keep orange text to headings, short emphasis and
+links people know are links; body copy stays navy or slate. Orange draws the
 eye to one thing; it never fills a page.
 
 **Topographic texture** — the signature of the refresh. Contour lines, scoped per
