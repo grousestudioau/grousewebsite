@@ -188,6 +188,8 @@ seo_head: |
 .gmb .gmb-close p{font-size:1.05rem!important;color:rgba(255,255,255,.55)!important;max-width:440px!important;margin:0 auto 32px!important;}
 .gmb .gmb-close .gmb-btn{display:inline-block!important;background:var(--orange)!important;color:#232639!important;padding:15px 36px!important;}
 .gmb .gmb-close .gmb-btn:hover{background:#FF8A5C!important;}
+/* no ring or dot bullets: rows are divided by hairlines (Josh, 23 Dec 2026) */
+.gmb .gmb-feats li::before,.gmb .gmb-inc-list li::before{display:none!important;}
 </style>
 
 <div class="gmb">
@@ -206,7 +208,6 @@ seo_head: |
   <section class="gmb-plans">
     <div class="gmb-wrap">
       <div class="gmb-head">
-        <span class="gmb-plate">The Options</span>
         <h2>Pick your frequency.</h2>
         <p>Memberships run week to week. Not sure which fits? <a href="#gmb-guide">See the guide below.</a></p>
       </div>
@@ -281,7 +282,6 @@ seo_head: |
     <div class="gmb-wrap">
       <div class="gmb-included-grid">
         <div>
-          <span class="gmb-plate">Every membership</span>
           <h2>Included with every plan.</h2>
           <ul class="gmb-inc-list">
             <li>Coached strength sessions</li>
@@ -303,7 +303,6 @@ seo_head: |
   <section class="gmb-guide" id="gmb-guide">
     <div class="gmb-wrap">
       <div class="gmb-head">
-        <span class="gmb-plate">Not sure?</span>
         <h2>Which one fits.</h2>
       </div>
       <div class="gmb-guide-grid">
@@ -331,30 +330,30 @@ seo_head: |
   <section class="gmb-faq">
     <div class="gmb-wrap-narrow">
       <h2>Common questions.</h2>
-      <div class="gmb-faq-item">
-        <p class="gmb-faq-q">Is there a contract?</p>
+      <details class="gmb-faq-item faq-card">
+        <summary class="gmb-faq-q">Is there a contract?</summary>
         <p class="gmb-faq-a">No. Memberships run week to week, paid in advance. Cancel any time by contacting Josh.</p>
-      </div>
-      <div class="gmb-faq-item">
-        <p class="gmb-faq-q">Do unused sessions roll over on 2&times; a Week?</p>
+      </details>
+      <details class="gmb-faq-item faq-card">
+        <summary class="gmb-faq-q">Do unused sessions roll over on 2&times; a Week?</summary>
         <p class="gmb-faq-a">No, sessions reset each week. If you&#8217;re training more than twice a week regularly, Unlimited works out better.</p>
-      </div>
-      <div class="gmb-faq-item">
-        <p class="gmb-faq-q">Can I switch plans?</p>
+      </details>
+      <details class="gmb-faq-item faq-card">
+        <summary class="gmb-faq-q">Can I switch plans?</summary>
         <p class="gmb-faq-a">Yes. <a href="{{ site.baseurl }}/contact/">Contact Josh</a> and he&#8217;ll sort it out.</p>
-      </div>
-      <div class="gmb-faq-item">
-        <p class="gmb-faq-q">What&#8217;s the referral deal?</p>
+      </details>
+      <details class="gmb-faq-item faq-card">
+        <summary class="gmb-faq-q">What&#8217;s the referral deal?</summary>
         <p class="gmb-faq-a">Bring your person. When they join, your next week&#8217;s on us, credited straight to your membership.</p>
-      </div>
-      <div class="gmb-faq-item">
-        <p class="gmb-faq-q">How do I book sessions?</p>
+      </details>
+      <details class="gmb-faq-item faq-card">
+        <summary class="gmb-faq-q">How do I book sessions?</summary>
         <p class="gmb-faq-a">Through the Mindbody app. You can sign up or log in from the Login link in the menu.</p>
-      </div>
-      <div class="gmb-faq-item">
-        <p class="gmb-faq-q">Are beginners welcome?</p>
+      </details>
+      <details class="gmb-faq-item faq-card">
+        <summary class="gmb-faq-q">Are beginners welcome?</summary>
         <p class="gmb-faq-a">Always. Every session is coached and every exercise scales to your level. You don&#8217;t need any experience to start.</p>
-      </div>
+      </details>
     </div>
   </section>
 

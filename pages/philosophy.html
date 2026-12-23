@@ -83,6 +83,15 @@ seo_head: |
   font-size:clamp(1.15rem,1.9vw,1.4rem)!important;font-weight:700!important;
   line-height:1.35!important;color:var(--navy)!important;}
 
+/* beliefs as cards (23 Dec 2026) */
+.gsp .gsp-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px!important;}
+@media(max-width:768px){.gsp .gsp-grid{grid-template-columns:minmax(0,1fr)!important;gap:12px!important;}}
+.gsp .gsp-grid .gsp-belief,.gsp .gsp-grid .gsp-belief:first-child,.gsp .gsp-grid .gsp-belief:last-child{background:#fff!important;border:1px solid rgba(45,48,71,.14)!important;border-radius:4px!important;padding:32px!important;}
+@media(max-width:768px){.gsp .gsp-grid .gsp-belief,.gsp .gsp-grid .gsp-belief:first-child,.gsp .gsp-grid .gsp-belief:last-child{padding:24px!important;}}
+.gsp .gsp-grid .gsp-belief h2{font-size:clamp(1.3rem,2.1vw,1.6rem)!important;margin-bottom:14px!important;}
+.gsp .gsp-grid .gsp-belief-body{font-size:1rem!important;line-height:1.7!important;margin:0!important;}
+.gsp .gsp-beliefs .gsp-pullquote{margin:48px 0 0!important;max-width:720px!important;}
+
 /* creed */
 .gsp .gsp-creed{position:relative!important;overflow:hidden!important;background:var(--navy)!important;padding:110px 0!important;text-align:center!important;}
 .gsp .gsp-creed-bg{position:absolute!important;inset:0!important;background-image:url('{{ site.baseurl }}/wp-content/uploads/2026/08/summit-hero-fog.jpg')!important;background-size:cover!important;background-position:center!important;opacity:.28!important;}
@@ -120,39 +129,36 @@ seo_head: |
   
   <section class="gsp-beliefs">
     <div class="gsp-wrap">
-      <div class="gsp-col">
+      <div class="gsp-grid">
 
         <div class="gsp-belief">
-          <span class="gsp-belief-num">Belief 01</span>
+          <span class="gsp-belief-num">01</span>
           <h2>Every goal lives outside the gym.</h2>
-          <p class="gsp-belief-body">It might be a first 5k, or a trek you&#8217;ve talked about for years, a Spartan with your mates, keeping up with your kids for the next twenty years. Whatever it is, you go and do it out there. The gym is where you get ready.</p>
-          <p class="gsp-belief-body"><strong>Think of this place as basecamp.</strong> You get ready here, then go and do the thing you&#8217;re training for. Ask any coach what they&#8217;re training for and they&#8217;ll have an answer. They&#8217;ll ask you the same thing.</p>
-          <div class="gsp-pullquote">
-            <p>What&#8217;s your out there? Every member has an answer. If you don&#8217;t yet, we&#8217;ll help you find one.</p>
-          </div>
+          <p class="gsp-belief-body">A first 5k, a trek you&#8217;ve talked about for years, a Spartan with your mates, keeping up with your kids. You go and do it out there. <strong>Think of this place as basecamp</strong>, where you get ready.</p>
         </div>
 
         <div class="gsp-belief">
-          <span class="gsp-belief-num">Belief 02</span>
+          <span class="gsp-belief-num">02</span>
           <h2>Consistency wins.</h2>
-          <p class="gsp-belief-body">The person who trains three times a week, every week, for two years builds something no short program can. That&#8217;s just how adaptation works: <strong>the body responds to repeated stimulus over time.</strong></p>
-          <p class="gsp-belief-body">The Strength Loop is built around this. It cycles four qualities across the year, strength, volume, power and foundation, so you keep progressing without starting over. When we run a focused block, it&#8217;s built for something out there, like an event or a trip with a date on it.</p>
+          <p class="gsp-belief-body">Three times a week, every week, for two years builds something no short program can. <strong>The body responds to repeated stimulus over time</strong>, and the Strength Loop is built around that.</p>
         </div>
 
         <div class="gsp-belief">
-          <span class="gsp-belief-num">Belief 03</span>
+          <span class="gsp-belief-num">03</span>
           <h2>You already know what to do.</h2>
-          <p class="gsp-belief-body">Move regularly, sleep enough, eat in a way that supports your life, manage your stress. None of it&#8217;s a secret. The information has been around for decades.</p>
-          <p class="gsp-belief-body">The gap is consistency. <strong>Our job is to make it easier to keep doing what you already know works:</strong> good coaching, programming built around you, and a place you want to show up to.</p>
+          <p class="gsp-belief-body">Move regularly, sleep enough, eat in a way that supports your life, manage your stress. None of it&#8217;s a secret. <strong>Our job is to make it easier to keep doing it.</strong></p>
         </div>
 
         <div class="gsp-belief">
-          <span class="gsp-belief-num">Belief 04</span>
+          <span class="gsp-belief-num">04</span>
           <h2>Physique is a side effect.</h2>
-          <p class="gsp-belief-body">Train consistently, sleep well, eat to support your body, and you&#8217;ll tend to look better.</p>
-          <p class="gsp-belief-body">It&#8217;s a side effect of the work, and the goal stays out there. <strong>When training is for something you want to do,</strong> it still matters on the days you don&#8217;t care how you look, in how you move and sleep and handle everything else. The way you look sorts itself out.</p>
+          <p class="gsp-belief-body">Train consistently, sleep well, eat to support your body, and you&#8217;ll tend to look better. <strong>When training is for something you want to do</strong>, the way you look sorts itself out.</p>
         </div>
 
+      </div>
+      <div class="gsp-pullquote">
+        <p>What&#8217;s your out there? Every member has an answer. If you don&#8217;t yet, we&#8217;ll help you find one.</p>
+      </div>
       </div>
     </div>
   </section>

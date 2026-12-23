@@ -157,6 +157,8 @@ seo_head: |
 @media(max-width:768px){.grt .grt-close{padding:56px 0!important;}
   .grt .grt-close-actions{flex-direction:column!important;align-items:stretch!important;}
   .grt .grt-close-actions a{text-align:center!important;}}
+/* no ring or dot bullets: rows are divided by hairlines (Josh, 23 Dec 2026) */
+.grt .grt-why-list li::before,.grt .grt-price-features li::before{display:none!important;}
 </style>
 
 <div class="grt">
@@ -180,7 +182,6 @@ seo_head: |
     <div class="grt-wrap">
       <div class="grt-why-inner">
         <div>
-          <span class="grt-eyebrow">For PTs &amp; trainers</span>
           <h2>A space built for trainers.</h2>
           <ul class="grt-why-list">
             <li>The gear&#8217;s here when you book and the floor is yours</li>

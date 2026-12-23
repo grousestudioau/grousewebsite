@@ -14,3 +14,17 @@ img.wp-smiley,img.emoji{display:inline!important;border:none!important;box-shado
 @media (max-width:400px){.btn,.btn-start,[class*="-btn"]:not([class*="-btns"]),.gct-submit{padding-left:18px!important;padding-right:18px!important;font-size:.9375rem!important;white-space:nowrap}}
 .site-header :focus-visible,.site-footer :focus-visible,[data-dark] :focus-visible,[class*="-hero"] :focus-visible,[class*="-close"] :focus-visible,.gmb-card-feat :focus-visible,.gsn-offer-card-feat :focus-visible{outline-color:#fff!important;box-shadow:0 0 0 5px #232639!important}
 html,body{overflow-x:clip}
+
+/* Questions as cards that open (23 Dec 2026). One card per question, white on the paper,
+   hairline edge, 4px corners; only the question shows until it is opened. Native
+   <details>, so it works without JS. Overrides each page's old ruled list. */
+:is(.gsn,.gmb,.gct) details.faq-card{background:#fff!important;border:1px solid rgba(45,48,71,.14)!important;border-radius:4px!important;padding:0!important;margin:0 0 10px!important;}
+:is(.gsn,.gmb,.gct) details.faq-card:first-of-type{border-top:1px solid rgba(45,48,71,.14)!important;}
+:is(.gsn,.gmb,.gct) details.faq-card>summary{list-style:none!important;cursor:pointer!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:16px!important;padding:18px 20px!important;margin:0!important;}
+:is(.gsn,.gmb,.gct) details.faq-card>summary::-webkit-details-marker{display:none!important;}
+:is(.gsn,.gmb,.gct) details.faq-card>summary::after{content:""!important;flex:none!important;width:12px!important;height:12px!important;
+  background:linear-gradient(#FF6633,#FF6633) center/12px 2px no-repeat,linear-gradient(#FF6633,#FF6633) center/2px 12px no-repeat!important;transition:transform .25s cubic-bezier(0.22,1,0.36,1)!important;}
+:is(.gsn,.gmb,.gct) details.faq-card[open]>summary::after{transform:rotate(45deg)!important;}
+:is(.gsn,.gmb,.gct) details.faq-card>summary:focus-visible{outline:2px solid #FF6633!important;outline-offset:2px!important;}
+:is(.gsn,.gmb,.gct) details.faq-card>p{padding:0 20px 20px!important;margin:0!important;}
+@media (prefers-reduced-motion: reduce){:is(.gsn,.gmb,.gct) details.faq-card>summary::after{transition:none!important;}}

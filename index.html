@@ -448,7 +448,9 @@ a.more:hover { transform: translateX(5px); }
 #pricing .per { font-family: 'Rajdhani',sans-serif; font-size: 12.5px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--slate); }
 #pricing .card.featured .per { color: var(--slate-light); }
 #pricing ul { list-style: none; margin: 26px 0 30px; flex: 1; }
-#pricing ul li { padding: 8px 0 8px 24px; position: relative; font-size: 16px; }
+#pricing ul li { padding: 9px 0; position: relative; font-size: 16px; }
+#pricing ul li + li { border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent); }
+#pricing ul li::before { display: none; }
 #pricing ul li::before {
   content: "";
   position: absolute; left: 0; top: 16px;

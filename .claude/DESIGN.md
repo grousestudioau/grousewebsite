@@ -141,4 +141,11 @@ proves impossible natively — not before.
 - **Dark sections:** navy / navy-deep for emphasis moments (hero, closing CTA).
 - **Signplate:** navy bg, paper text, geom-graphic 600 — the wayfinding marker.
 - **HUD:** fixed instrument, bottom-left (`22px`), `z-index: 80`, mono.
-- **Eyebrows:** mono, uppercase, tracked. One per major section, maximum.
+- **Eyebrows and signplates:** Rajdhani, uppercase, tracked. Rare, as in the app:
+  only where it adds something the heading under it doesn't say (Josh, 23 Dec
+  2026: a plate that repeats its title is a problem). The home page's trail
+  plates are the exception.
+- **Lists:** rows divided by hairlines, no ring or dot bullets (Josh, 23 Dec 2026:
+  "lame and generic").
+- **Questions:** each question a white card with a hairline edge that opens to its
+  answer (`details.faq-card`, styles in `assets/css/grouse.css`).
