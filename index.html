@@ -56,7 +56,7 @@ seo_head: |
   --h-section: clamp(31px, 4.2vw, 48px);
   --orange-text: var(--orange); /* Josh, 23 Dec: core orange only, no darker text orange (2.6:1 on paper) */
   --orange-on-dark: var(--orange); /* core orange on navy: 4.4:1 */
-  --on-orange: var(--navy-deep); /* text on orange fills: 5.1:1 */
+  --on-orange: #fff; /* Josh, 23 Dec: white on orange (2.9:1) */
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
@@ -262,7 +262,7 @@ h1, h2, h3 {
 /* ---------- the loop ---------- */
 #loop { background: var(--navy); color: var(--paper); padding: 14vh 26px; text-align: center; overflow: hidden; }
 #loop .topo-img { position: absolute; bottom: -60px; left: -140px; width: 620px; opacity: 0.9; pointer-events: none; }
-#loop .signplate { background: var(--orange); color: var(--on-orange); }
+#loop .signplate { background: var(--orange); color: #fff; }
 #loop h2 { color: var(--white); font-size: var(--h-section); margin: 26px 0 10px; }
 #loop .loop-diagram { max-width: 520px; margin: 6vh auto; }
 #loop .loop-diagram svg { width: 100%; height: auto; overflow: visible; display: block; }
@@ -438,7 +438,7 @@ a.more:hover { transform: translateX(5px); }
 #pricing .card.featured h3, #pricing .card.featured .price { color: var(--white); }
 #pricing .tag {
   position: absolute; top: -13px; left: 32px;
-  background: var(--orange); color: var(--on-orange);
+  background: var(--orange); color: #fff;
   font-family: 'Rajdhani',sans-serif;
   font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
   padding: 5px 12px; border-radius: 3px;
