@@ -94,7 +94,7 @@ so both of us produce the same thing.
   locally beyond Jekyll if you want to preview.
 - **Look:** Grouse "Adventurer" system (`.claude/DESIGN.md`). Light ground
   (paper `#f4f1ea`), navy `#2d3047` base, orange `#ff6633` as accent only — never
-  flooded. Type: `geom-graphic` (display) / Barlow (body) / Space Mono (labels).
+  flooded. Type: `geom-graphic` (display) / Barlow (body) / Rajdhani (labels, the app's label face; Space Mono retired Dec 2026).
   Topographic contour texture, grain overlay, 3–4px radius (hard-edged on
   purpose). Motion is CSS + `IntersectionObserver`; reduced-motion is handled and
   must stay handled.

@@ -51,8 +51,12 @@ Three families, three jobs.
   `.signplate` only.
 - **Body — `Barlow`**, 400/500/600 + italic 400. Stack:
   `'Barlow', -apple-system, sans-serif`.
-- **Mono — `IBM Plex Mono`**, 400/500. Class `.mono`: uppercase,
-  `letter-spacing: .07em`. Instrument labels, coordinates, HUD, eyebrows.
+- **Labels — `Rajdhani`** (the app's label face), SemiBold for 400 to 600
+  and Bold for 700, self-hosted in `_includes/fonts.html` with
+  `size-adjust: 108%` so it keeps the cap height of the Space Mono it
+  replaced (Dec 2026). Class `.mono`: uppercase, tracked. Instrument labels,
+  coordinates, HUD, eyebrows. Its figures differ in width, so not for numbers
+  read down a column.
 
 `geom-graphic` is a Typekit/Adobe Fonts webfont — it needs a reachable kit link.
 Anything that has to render offline or get exported (PDF, email, ad creative)
@@ -68,11 +72,11 @@ must have a fallback decided, not inherited.
 | Section heading | `--h-section: clamp(31px, 4.2vw, 48px)` |
 | Body | 16.5–19px, `line-height: 1.65` |
 | Secondary | 15px |
-| Mono / meta | 11–12px, `letter-spacing: .08em` |
+| Labels / meta | 11–12px, `letter-spacing: .08em` |
 
-Body floor is **16.5px**. Mono at 11–12px is the one exception — it reads as an
-instrument label, not a sentence, and only survives at that size in uppercase
-mono with tracking. Do not set prose below 15px.
+Body floor is **16.5px**. Labels at 11–12px are the one exception: they read as
+instrument labels, not sentences, and only survive at that size in uppercase
+Rajdhani with tracking. Do not set prose below 15px.
 
 ## Radius
 
