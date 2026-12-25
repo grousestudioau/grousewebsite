@@ -48,11 +48,6 @@ seo_head: |
 .gct .gct-wrap{max-width:1100px!important;margin:0 auto!important;padding:0 40px!important;}
 @media(max-width:768px){.gct .gct-wrap{padding:0 24px!important;}}
 
-.gct .gct-plate{display:inline-block!important;background:var(--navy)!important;color:var(--bg)!important;
-  font-family:"geom-graphic","geom-fb",sans-serif!important;font-weight:600!important;font-size:.78rem!important;
-  letter-spacing:.14em!important;text-transform:uppercase!important;padding:7px 26px 7px 16px!important;
-  clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%)!important;
-  transform:rotate(-1.2deg)!important;margin-bottom:18px!important;}
 .gct .gct-btn{display:inline-block!important;background:var(--orange)!important;color:#fff!important;
   font-size:1rem!important;font-weight:600!important;text-decoration:none!important;padding:15px 32px!important;
   border-radius:3px!important;transition:background .2s!important;}
@@ -60,15 +55,12 @@ seo_head: |
 
 /* hero */
 .gct .gct-hero{background:var(--navy)!important;padding:116px 0 72px!important;}
-.gct .gct-hero .gct-plate{background:var(--orange)!important;color:#fff!important;}
-.gct .gct-hero h1{color:#fff!important;margin-bottom:14px!important;max-width:640px!important;}
+.gct .gct-hero h1{color:#fff!important;}
 .gct .gct-hero h1 em{font-style:normal!important;color:var(--orange)!important;}
-.gct .gct-hero-intro{font-size:1.1rem!important;line-height:1.6!important;
-  color:rgba(255,255,255,.7)!important;max-width:480px!important;}
-@media(max-width:768px){.gct .gct-hero{padding:104px 0 56px!important;}}
+@media(max-width:768px){.gct .gct-hero{padding:104px 0 56px!important;}.gct .gct-hero h1 br{display:none!important;}}
 
 /* main: details + form */
-.gct .gct-main{background:var(--bg)!important;padding:84px 0!important;border-bottom:1px solid var(--rule)!important;}
+.gct .gct-main{background:var(--bg)!important;padding:64px 0 84px!important;}
 @media(max-width:768px){.gct .gct-main{padding:56px 0!important;}}
 .gct .gct-main-grid{display:grid!important;grid-template-columns:1fr 1fr!important;
   gap:72px!important;align-items:start!important;}
@@ -76,9 +68,10 @@ seo_head: |
 .gct .gct-col-heading{font-size:1.4rem!important;margin-bottom:24px!important;}
 
 /* details */
-.gct .gct-detail-row{padding:18px 0!important;border-bottom:1px solid var(--rule)!important;
+.gct .gct-detail-row{padding:18px 0!important;
   display:flex!important;gap:20px!important;align-items:flex-start!important;}
-.gct .gct-detail-row:first-of-type{border-top:1px solid var(--rule)!important;}
+.gct .gct-detail-row:first-of-type{padding-top:0!important;}
+.gct .gct-detail-row+.gct-detail-row{border-top:1px solid var(--rule)!important;}
 .gct .gct-detail-label{font-family:'Rajdhani',sans-serif!important;font-size:.7rem!important;
   font-weight:500!important;letter-spacing:.1em!important;
   text-transform:uppercase!important;color:var(--mid)!important;width:90px!important;
@@ -87,39 +80,26 @@ seo_head: |
 .gct .gct-detail-value a{color:#FF6633!important;text-decoration:none!important;}
 .gct .gct-detail-value a:hover{text-decoration:underline!important;}
 .gct .gct-detail-note{display:block!important;font-size:.88rem!important;color:var(--mid)!important;margin-top:4px!important;}
-.gct .gct-coords{display:block!important;font-family:'Rajdhani',sans-serif!important;font-size:.72rem!important;
-  letter-spacing:.06em!important;color:var(--mid)!important;margin-top:6px!important;}
-
-/* hours */
-.gct .gct-hours{margin-top:32px!important;}
-.gct .gct-hours-heading{display:block!important;font-family:'Rajdhani',sans-serif!important;font-size:.7rem!important;
-  font-weight:500!important;letter-spacing:.1em!important;
-  text-transform:uppercase!important;color:var(--mid)!important;margin-bottom:8px!important;}
-.gct .gct-hours-row{display:flex!important;justify-content:space-between!important;
-  padding:10px 0!important;border-bottom:1px solid var(--rule)!important;font-size:.95rem!important;}
-.gct .gct-hours-row:last-child{border-bottom:none!important;}
-.gct .gct-hours-day{color:var(--navy)!important;font-weight:500!important;}
-.gct .gct-hours-time{color:var(--mid)!important;}
-.gct .gct-hours-closed{color:var(--mid)!important;font-style:italic!important;}
+.gct .gct-hours{display:grid!important;grid-template-columns:auto auto!important;gap:4px 28px!important;}
+@media(max-width:768px){.gct .gct-detail-row{gap:16px!important;}.gct .gct-detail-label{width:72px!important;}
+  .gct .gct-hours{gap:4px 16px!important;}}
+.gct .gct-hours+.gct-detail-note{margin-top:10px!important;}
 
 /* form */
-.gct .gct-form-sub{font-size:1rem!important;color:var(--mid)!important;
-  margin-top:-12px!important;margin-bottom:24px!important;}
 .gct .gct-form{display:flex!important;flex-direction:column!important;gap:16px!important;}
 .gct .gct-field-row{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px!important;}
-@media(max-width:500px){.gct .gct-field-row{grid-template-columns:1fr!important;}}
+@media(max-width:500px){.gct .gct-field-row{grid-template-columns:1fr!important;gap:16px!important;}}
 .gct .gct-field{display:flex!important;flex-direction:column!important;gap:6px!important;}
 .gct .gct-field label{font-size:.85rem!important;font-weight:600!important;color:var(--navy)!important;}
-.gct .gct-optional{font-weight:400!important;color:var(--light)!important;}
-.gct .gct-req{color:var(--orange)!important;margin-left:2px!important;}
 .gct .gct-field input,.gct .gct-field select,.gct .gct-field textarea{
   font-family:'GrouseText','Barlow',sans-serif!important;font-size:1rem!important;color:var(--navy)!important;
   background:#fff!important;border:1px solid var(--mid)!important;border-radius:3px!important;
-  padding:12px 14px!important;width:100%!important;outline:none!important;
+  padding:0 14px!important;height:48px!important;width:100%!important;outline:none!important;
   transition:border-color .2s!important;appearance:none!important;}
 .gct .gct-field input:focus,.gct .gct-field select:focus,.gct .gct-field textarea:focus{
   border-color:var(--orange)!important;}
-.gct .gct-field textarea{resize:vertical!important;min-height:104px!important;}
+.gct .gct-field select{padding-right:40px!important;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%232D3047' stroke-width='1.6'%3E%3Cpath d='m3 6 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center/16px!important;}
+.gct .gct-field textarea{resize:vertical!important;height:auto!important;min-height:104px!important;padding:12px 14px!important;}
 .gct .gct-submit{background:var(--orange)!important;color:#fff!important;
   font-family:'GrouseText','Barlow',sans-serif!important;font-size:1rem!important;font-weight:600!important;
   padding:14px 30px!important;border-radius:3px!important;border:none!important;
@@ -133,12 +113,9 @@ seo_head: |
   width:1px!important;height:1px!important;overflow:hidden!important;}
 
 /* faq */
-.gct .gct-faq{background:var(--bg-warm)!important;padding:84px 0!important;border-bottom:1px solid var(--rule)!important;}
+.gct .gct-faq{background:var(--bg-warm)!important;padding:84px 0!important;}
 @media(max-width:768px){.gct .gct-faq{padding:56px 0!important;}}
-.gct .gct-faq-inner{max-width:760px!important;}
 .gct .gct-faq h2{font-size:clamp(1.5rem,2.6vw,2rem)!important;margin-bottom:32px!important;}
-.gct .gct-faq-item{padding:24px 0!important;border-bottom:1px solid var(--rule)!important;}
-.gct .gct-faq-item:first-of-type{border-top:1px solid var(--rule)!important;}
 .gct .gct-faq-q{font-family:"geom-graphic","geom-fb",sans-serif!important;font-size:1rem!important;text-transform:uppercase!important;
   font-weight:700!important;letter-spacing:.02em!important;color:var(--navy)!important;margin-bottom:8px!important;}
 .gct .gct-faq-a{font-size:1rem!important;line-height:1.7!important;color:var(--mid)!important;}
@@ -147,11 +124,9 @@ seo_head: |
 
 /* close */
 .gct .gct-close{background:var(--navy)!important;padding:84px 0!important;text-align:center!important;}
-.gct .gct-close h2{font-size:clamp(1.5rem,2.6vw,2rem)!important;color:#fff!important;
-  max-width:520px!important;margin:0 auto 12px!important;}
+.gct .gct-close h2{font-size:clamp(1.5rem,2.6vw,2rem)!important;color:#fff!important;text-wrap:balance!important;
+  margin:0 0 32px!important;}
 .gct .gct-close h2 em{font-style:normal!important;color:var(--orange)!important;}
-.gct .gct-close-sub{font-size:1.05rem!important;color:rgba(255,255,255,.55)!important;
-  max-width:420px!important;margin:0 auto 32px!important;}
 @media(max-width:768px){.gct .gct-close .gct-btn{width:100%!important;max-width:400px!important;}}
 </style>
 
@@ -160,7 +135,7 @@ seo_head: |
   
   <section class="gct-hero">
     <div class="gct-wrap">
-      <h1>Questions or bookings?<br>Or just <em>saying hi.</em></h1>
+      <h1>Questions or bookings? <br>Or just <em>saying hi.</em></h1>
     </div>
   </section>
 
@@ -176,8 +151,6 @@ seo_head: |
             <span class="gct-detail-label">Address</span>
             <p class="gct-detail-value">
               <a href="https://maps.app.goo.gl/De6AuUvWYsnQBexe6" target="_blank" rel="noopener noreferrer nofollow">26 Victoria Road, Hawthorn East VIC 3123</a>
-              <span class="gct-detail-note">Doors open 15 minutes before your session.</span>
-              <span class="gct-coords">37.8220&deg;S 145.0472&deg;E</span>
             </p>
           </div>
           <div class="gct-detail-row">
@@ -192,30 +165,15 @@ seo_head: |
             </p>
           </div>
           <div class="gct-detail-row">
-            <span class="gct-detail-label">Booking</span>
-            <p class="gct-detail-value">
-              All sessions booked through the app.
-              <span class="gct-detail-note"><a href="https://signin.mindbodyonline.com/signin?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3DMindbody.BrandedWeb.Legacy%26scope%3Dopenid%2520profile%2520email%2520offline_access%2520Mindbody.Api.Connect%2520Mindbody.Api.Payments%2520Mindbody.Api.Rest%2520Mindbody.Identity.UserGateway%2520Identity.Legacy.Gateway%26response_type%3Dcode%26response_mode%3Dform_post%26subscriberId%3D5741808%26redirect_uri%3Dhttps%253A%252F%252Fcart.mindbodyonline.com%252Fidentity_callback" target="_blank" rel="noopener noreferrer nofollow">Log in or sign up here &rarr;</a></span>
-            </p>
-          </div>
-
-          <div class="gct-hours">
-            <span class="gct-hours-heading">Studio hours</span>
-            <div class="gct-hours-row">
-              <span class="gct-hours-day">Mon &ndash; Thu</span>
-              <span class="gct-hours-time">5:45am &ndash; 7:30pm</span>
-            </div>
-            <div class="gct-hours-row">
-              <span class="gct-hours-day">Friday</span>
-              <span class="gct-hours-time">5:45am &ndash; 12:00pm</span>
-            </div>
-            <div class="gct-hours-row">
-              <span class="gct-hours-day">Saturday</span>
-              <span class="gct-hours-time">6:45am &ndash; 12:00pm</span>
-            </div>
-            <div class="gct-hours-row">
-              <span class="gct-hours-day">Sunday</span>
-              <span class="gct-hours-closed">Closed</span>
+            <span class="gct-detail-label">Hours</span>
+            <div class="gct-detail-value">
+              <div class="gct-hours">
+                <span>Mon &ndash; Thu</span><span>5:45am &ndash; 7:30pm</span>
+                <span>Friday</span><span>5:45am &ndash; 12:00pm</span>
+                <span>Saturday</span><span>6:45am &ndash; 12:00pm</span>
+                <span>Sunday</span><span>Closed</span>
+              </div>
+              <span class="gct-detail-note">Doors open 15 minutes before your session.</span>
             </div>
           </div>
         </div>
@@ -223,24 +181,23 @@ seo_head: |
         
         <div>
           <h2 class="gct-col-heading">Send a message.</h2>
-          <p class="gct-form-sub">Not sure if Grouse is right for you? Ask anything.</p>
           <form class="gct-form" id="gctContactForm">
             <div class="gct-field-row">
               <div class="gct-field">
-                <label for="gct-name">Name <span class="gct-req">*</span></label>
-                <input type="text" id="gct-name" name="name" placeholder="Your name" autocomplete="name" required>
+                <label for="gct-name">Name</label>
+                <input type="text" id="gct-name" name="name" autocomplete="name" required>
               </div>
               <div class="gct-field">
-                <label for="gct-email">Email <span class="gct-req">*</span></label>
-                <input type="email" id="gct-email" name="email" placeholder="your@email.com" autocomplete="email" required>
+                <label for="gct-email">Email</label>
+                <input type="email" id="gct-email" name="email" autocomplete="email" required>
               </div>
             </div>
             <div class="gct-field">
-              <label for="gct-phone">Phone <span class="gct-req">*</span></label>
-              <input type="tel" id="gct-phone" name="phone" placeholder="04xx xxx xxx" autocomplete="tel" required>
+              <label for="gct-phone">Phone</label>
+              <input type="tel" id="gct-phone" name="phone" autocomplete="tel" required>
             </div>
             <div class="gct-field">
-              <label for="gct-goal">What are you looking for? <span class="gct-req">*</span></label>
+              <label for="gct-goal">What are you looking for?</label>
               <select id="gct-goal" name="goal" required>
                 <option value="" disabled selected>Choose one</option>
                 <option value="membership">I&#8217;m interested in membership</option>
@@ -250,14 +207,14 @@ seo_head: |
               </select>
             </div>
             <div class="gct-field">
-              <label for="gct-message">Message <span class="gct-req">*</span></label>
-              <textarea id="gct-message" name="message" rows="4" required placeholder="What would you like to know? If you're training for something, tell us. Every answer works."></textarea>
+              <label for="gct-message">Message</label>
+              <textarea id="gct-message" name="message" rows="4" required></textarea>
             </div>
             <div class="gct-hp" aria-hidden="true">
               <label for="gct-company">Company</label>
               <input type="text" id="gct-company" name="company" tabindex="-1" autocomplete="off">
             </div>
-            <button type="submit" class="gct-submit">Send Message</button>
+            <button type="submit" class="gct-submit">Send message</button>
             <div class="gct-form-status" id="gctFormStatus"></div>
           </form>
         </div>
@@ -269,8 +226,7 @@ seo_head: |
   
   <section class="gct-faq">
     <div class="gct-wrap">
-      <div class="gct-faq-inner">
-        <h2>Quick answers.</h2>
+        <h2>Common questions.</h2>
         <details class="gct-faq-item faq-card">
         <summary class="gct-faq-q">Do I need to book before coming?</summary>
         <p class="gct-faq-a">Yes. All sessions are booked through the app. You can <a href="https://signin.mindbodyonline.com/signin?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3DMindbody.BrandedWeb.Legacy%26scope%3Dopenid%2520profile%2520email%2520offline_access%2520Mindbody.Api.Connect%2520Mindbody.Api.Payments%2520Mindbody.Api.Rest%2520Mindbody.Identity.UserGateway%2520Identity.Legacy.Gateway%26response_type%3Dcode%26response_mode%3Dform_post%26subscriberId%3D5741808%26redirect_uri%3Dhttps%253A%252F%252Fcart.mindbodyonline.com%252Fidentity_callback" target="_blank" rel="noopener noreferrer nofollow">sign up or log in here</a>.</p>
@@ -295,7 +251,6 @@ seo_head: |
         <summary class="gct-faq-q">Can I rent the studio for personal training or events?</summary>
         <p class="gct-faq-a">Yes. <a href="{{ site.baseurl }}/rent/">See the rental page</a> for details and availability.</p>
       </details>
-      </div>
     </div>
   </section>
 
@@ -303,7 +258,6 @@ seo_head: |
   <section class="gct-close">
     <div class="gct-wrap">
       <h2>Rather just <em>come in?</em></h2>
-      <p class="gct-close-sub">Your first session is half price. Book a time and introduce yourself.</p>
       <a href="{{ site.baseurl }}/first-session/" class="gct-btn">Book your first session, 50% off</a>
     </div>
   </section>
@@ -351,7 +305,7 @@ document.getElementById('gctContactForm').addEventListener('submit', async funct
     status.textContent = 'Something went wrong. Try emailing us directly at hello@grousestudio.au';
   } finally {
     btn.disabled = false;
-    btn.textContent = 'Send Message';
+    btn.textContent = 'Send message';
   }
 });
 </script>
