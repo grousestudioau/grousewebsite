@@ -80,7 +80,6 @@ h1, h2, h3 {
   text-transform: uppercase;
   letter-spacing: 0.01em;
 }
-.mono { font-family: 'Rajdhani',sans-serif; letter-spacing: 0.07em; text-transform: uppercase; }
 
 /* ---------- grain ---------- */
 .grain {
@@ -89,27 +88,6 @@ h1, h2, h3 {
   pointer-events: none; z-index: 95; opacity: 0.05;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
 }
-
-/* ---------- fixed chrome ---------- */
-.topbar {
-  position: fixed; top: 0; left: 0; right: 0;
-  z-index: 80;
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 16px 26px;
-  pointer-events: none;
-}
-.topbar > * { pointer-events: auto; }
-.topbar .glogo { height: 22px; width: auto; display: block; }
-.topbar.on-dark .glogo-navy { fill: var(--paper); }
-.topbar .cta {
-  font-weight: 600; font-size: 15px;
-  background: var(--orange); color: #fff;
-  text-decoration: none;
-  padding: 10px 20px; border-radius: 3px;
-  transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
-}
-.topbar .cta:hover { transform: translateY(-2px); box-shadow: 0 6px 16px -6px rgba(35,38,57,0.4); }
-
 
 /* ---------- hero ---------- */
 .hero {
@@ -136,7 +114,7 @@ h1, h2, h3 {
 .hero h1 { font-size: clamp(44px, 8.4vw, 122px); color: var(--white); max-width: 10.284em; }
 .hero h1 .out { color: var(--orange); }
 .hero .sub { margin-top: 22px; font-size: 19px; max-width: 66ch; color: rgba(244,241,234,0.88); }
-.hero .startline { margin-top: 44px; display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+.hero .startline { margin-top: 44px; }
 .btn-start {
   display: inline-block;
   font-weight: 600; font-size: 17px; text-decoration: none;
@@ -145,10 +123,6 @@ h1, h2, h3 {
   transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
 }
 .btn-start:hover { transform: translateY(-2px); box-shadow: 0 8px 20px -8px rgba(0,0,0,0.5); }
-.hero .scale { display: flex; align-items: center; gap: 12px; color: rgba(244,241,234,0.55); font-size: 12px; }
-.hero .scale .bar { display: flex; }
-.hero .scale .bar i { width: 30px; height: 4px; background: rgba(244,241,234,0.5); }
-.hero .scale .bar i:nth-child(2n) { background: transparent; border: 1px solid rgba(244,241,234,0.5); }
 /* ---------- destinations (one screen) ---------- */
 #destinations {
   position: relative;
@@ -246,9 +220,9 @@ h1, h2, h3 {
 }
 #basecamp .snap img { width: 100%; display: block; filter: saturate(0.95) contrast(1.02); }
 #basecamp .snap .cap {
-  position: absolute; bottom: 12px; left: 14px;
+  position: absolute; bottom: 12px; left: 12px;
   font-family: 'Rajdhani',sans-serif;
-  font-size: 11px; letter-spacing: 0.08em;
+  font-size: 13px; line-height: 1.6; letter-spacing: 0.08em;
   color: var(--slate); text-transform: uppercase;
 }
 #basecamp .aside { max-width: 420px; margin: 10vh 0 0 14%; font-size: 19px; }
@@ -314,16 +288,15 @@ a.more:hover { transform: translateX(5px); }
   pointer-events: none;
 }
 #ridge .panel.shot .cap {
-  position: absolute; left: 2px; bottom: -30px;
-  font-family: 'Rajdhani',sans-serif;
-  font-size: 11.5px; letter-spacing: 0.08em;
-  color: var(--slate-light); text-transform: uppercase;
+  position: absolute; left: 0; bottom: -30px;
+  font-size: 14px;
+  color: var(--slate-light);
   white-space: nowrap;
 }
 #ridge .panel.last { margin-right: 10vw; }
 @media (max-width: 820px) {
   #ridge { height: auto !important; }
-  #ridge .pin { position: relative; height: auto; padding: 64px 0 72px; }
+  #ridge .pin { position: relative; top: auto; height: auto; padding: 64px 0 72px; }
   #ridge .track {
     overflow-x: auto;
     scroll-snap-type: x mandatory;
@@ -434,7 +407,7 @@ a.more:hover { transform: translateX(5px); }
   transition: transform 0.35s var(--ease-out), box-shadow 0.35s var(--ease-out);
 }
 #pricing .card:hover { transform: translateY(-5px); box-shadow: 0 16px 30px -16px rgba(45,48,71,0.3); }
-#pricing .card.featured { background: var(--navy); color: var(--paper); border-color: var(--navy); padding-top: 52px; }
+#pricing .card.featured { background: var(--navy); color: var(--paper); border-color: var(--navy); }
 #pricing .card.featured h3, #pricing .card.featured .price { color: var(--white); }
 #pricing .tag {
   position: absolute; top: -13px; left: 32px;
@@ -444,38 +417,24 @@ a.more:hover { transform: translateX(5px); }
   padding: 5px 12px; border-radius: 3px;
 }
 #pricing .card h3 { font-size: 21px; }
-#pricing .price { font-family: "geom-graphic","geom-fb",sans-serif; font-weight: 700; font-size: 46px; margin: 12px 0 2px; line-height: 1; }
-#pricing .per { font-family: 'Rajdhani',sans-serif; font-size: 12.5px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--slate); }
+#pricing .price { font-family: "geom-graphic","geom-fb",sans-serif; font-weight: 700; font-size: 46px; margin: 12px 0 0; line-height: 1; }
+#pricing .per { font-size: 16px; color: var(--slate); margin: 8px 0 30px; }
 #pricing .card.featured .per { color: var(--slate-light); }
-#pricing ul { list-style: none; margin: 26px 0 30px; flex: 1; }
-#pricing ul li { padding: 9px 0; position: relative; font-size: 16px; }
-#pricing ul li + li { border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent); }
-#pricing ul li::before { display: none; }
-#pricing ul li::before {
-  content: "";
-  position: absolute; left: 0; top: 16px;
-  width: 10px; height: 10px;
-  border-radius: 50%;
-  border: 2.5px solid var(--orange);
-}
 #pricing .btn {
   display: inline-block;
   font-weight: 600; font-size: 16.5px;
   text-decoration: none; text-align: center;
-  padding: 15px 30px; border-radius: 3px;
+  margin-top: auto; padding: 14px 30px;
+  border: 1px solid transparent; border-radius: 3px;
   transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
 }
 #pricing .btn:hover { transform: translateY(-2px); }
-#pricing .btn-navy { background: var(--navy); color: var(--white); }
+#pricing .btn-line { background: transparent; color: var(--navy); border-color: rgba(45,48,71,0.3); }
+#pricing .btn-line:hover { background: var(--navy); color: var(--white); border-color: var(--navy); }
 #pricing .btn-orange { background: var(--orange); color: #fff; }
-#pricing .note { margin-top: 44px; color: var(--slate); font-size: 16.5px; }
+#pricing .note { margin-top: 28px; color: var(--slate); font-size: 16.5px; }
+#pricing .note + .note { margin-top: 10px; }
 #pricing .note a { color: var(--orange-text); font-weight: 600; text-decoration: none; }
-
-/* ---------- one-on-one ---------- */
-#guide { padding: 10vh 26px 14vh; }
-#guide .inner { max-width: 620px; margin: 0 auto; text-align: center; }
-#guide h2 { font-size: var(--h-section); margin: 22px 0 14px; }
-#guide p { font-size: 18.5px; color: var(--slate); }
 
 /* ---------- summit ---------- */
 #summit {
@@ -512,16 +471,6 @@ a.more:hover { transform: translateX(5px); }
 #summit h2 em { font-style: normal; color: var(--orange); }
 #summit p { color: rgba(244,241,234,0.82); font-size: 19px; margin-bottom: 40px; }
 
-footer { background: var(--navy-deep); color: var(--slate-light); padding: 60px 26px 36px; font-size: 15px; }
-footer .inner {
-  max-width: 1200px; margin: 0 auto;
-  display: flex; justify-content: space-between; align-items: baseline;
-  gap: 30px; flex-wrap: wrap;
-}
-footer .coords { font-family: 'Rajdhani',sans-serif; font-size: 12px; letter-spacing: 0.06em; }
-footer a { color: var(--slate-light); text-decoration: none; }
-footer a:hover { color: var(--paper); }
-
 /* ---------- reveals ---------- */
 .js .reveal { opacity: 0; transform: translateY(26px); transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out); }
 .js .reveal.in { opacity: 1; transform: none; }
@@ -539,7 +488,7 @@ footer a:hover { color: var(--paper); }
 
 
 
-<section class="hero" data-leg="Setting out" data-dark>
+<section class="hero" data-dark>
   <div class="photo"><img fetchpriority="high" width="2000" height="1333" decoding="async" src="{{ site.baseurl }}/wp-content/uploads/2026/07/hero-frontage.jpg" srcset="{{ site.baseurl }}/wp-content/uploads/2026/07/hero-frontage-640w.jpg 640w, {{ site.baseurl }}/wp-content/uploads/2026/07/hero-frontage-1080w.jpg 1080w, {{ site.baseurl }}/wp-content/uploads/2026/07/hero-frontage-1600w.jpg 1600w, {{ site.baseurl }}/wp-content/uploads/2026/07/hero-frontage.jpg 2000w" sizes="(max-width: 767px) 390px, 1440px" alt="The Grouse Studio building in Hawthorn East"></div>
   <div class="video" aria-hidden="true">
     <video id="hero-video" muted loop playsinline preload="none">
@@ -553,13 +502,12 @@ footer a:hover { color: var(--paper); }
     <p class="sub">Coached small-group strength in Hawthorn East, programmed year-round for what you&#8217;re actually training for.</p>
     <div class="startline">
       <a class="btn-start" href="{{ site.baseurl }}/first-session/">Book your first session, 50% off</a>
-      <div class="scale mono"><div class="bar"><i></i><i></i><i></i><i></i></div><span>You are here, Hawthorn East</span></div>
     </div>
   </div>
 </section>
 
 
-<section id="destinations" data-leg="Destinations">
+<section id="destinations">
   <img loading="lazy" width="1120" height="920" decoding="async" class="topo" src="{{ site.baseurl }}/wp-content/uploads/2026/07/topo-1-light.png" alt="">
   <div class="dest-inner">
     <span class="signplate reveal">Destinations</span>
@@ -582,7 +530,7 @@ footer a:hover { color: var(--paper); }
   </svg>
 
   
-  <section id="basecamp" data-leg="Basecamp">
+  <section id="basecamp">
     <div class="field">
       <div class="statement reveal" data-stop data-x="22">
         <span class="signplate">Basecamp</span>
@@ -591,7 +539,7 @@ footer a:hover { color: var(--paper); }
       </div>
       <div class="snap reveal" data-stop data-x="74">
         <img loading="lazy" width="1400" height="933" decoding="async" src="{{ site.baseurl }}/wp-content/uploads/2026/07/basecamp-floor.jpg" srcset="{{ site.baseurl }}/wp-content/uploads/2026/07/basecamp-floor-640w.jpg 640w, {{ site.baseurl }}/wp-content/uploads/2026/07/basecamp-floor-1080w.jpg 1080w, {{ site.baseurl }}/wp-content/uploads/2026/07/basecamp-floor.jpg 1400w" sizes="(max-width: 767px) 299px, 411px" alt="A session on the floor at Grouse Studio">
-        <span class="cap">26 Victoria Rd, 37.8220°S 145.0472°E</span>
+        <span class="cap">26 Victoria Rd</span>
       </div>
       <p class="aside reveal">You come back stronger each time.</p>
       <img loading="lazy" width="1680" height="556" decoding="async" class="ridge-art reveal" src="{{ site.baseurl }}/wp-content/uploads/2026/07/art-ridge.png" alt="">
@@ -599,12 +547,12 @@ footer a:hover { color: var(--paper); }
   </section>
 
   
-  <section id="creed" data-leg="Basecamp">
+  <section id="creed">
     <h2 class="reveal">Nobody stays at basecamp<span class="dot">.</span></h2>
   </section>
 
   
-  <section id="loop" data-leg="The Program" data-dark>
+  <section id="loop" data-dark>
     <img loading="lazy" width="1120" height="920" decoding="async" class="topo-img" src="{{ site.baseurl }}/wp-content/uploads/2026/07/topo-2-dark.png" alt="">
     <span class="signplate reveal" data-stop data-x="50">The Program</span>
     <h2 class="reveal">The Strength Loop</h2>
@@ -633,7 +581,7 @@ footer a:hover { color: var(--paper); }
   </section>
 
   
-  <section id="ridge" data-leg="The Guides" data-dark>
+  <section id="ridge" data-dark>
     <div class="pin">
       <div class="track" id="ridge-track">
         <div class="panel intro">
@@ -653,7 +601,7 @@ footer a:hover { color: var(--paper); }
   </section>
 
   
-  <section id="notes" data-leg="Field Notes">
+  <section id="notes">
     <img loading="lazy" width="1120" height="920" decoding="async" class="topo-img" src="{{ site.baseurl }}/wp-content/uploads/2026/07/topo-3-light.png" alt="">
     <div class="inner">
       <span class="signplate reveal" data-stop data-x="80">Field Notes</span>
@@ -678,7 +626,7 @@ footer a:hover { color: var(--paper); }
   </section>
 
   
-  <section id="checkpoint" data-leg="Checkpoint">
+  <section id="checkpoint">
     <div class="inner">
       <span class="signplate reveal" data-stop data-x="52">Checkpoint</span>
       <h2 class="reveal">You&#8217;ll probably enjoy training with us if&hellip;</h2>
@@ -693,35 +641,33 @@ footer a:hover { color: var(--paper); }
   </section>
 
   
-  <section id="pricing" data-leg="Provisions">
+  <section id="pricing">
     <div class="inner">
       <span class="signplate reveal" data-stop data-x="24">Membership</span>
       <h2 class="reveal">Ways to train.</h2>
-      <p class="lede reveal">Memberships run week to week or month to month. Your first session is half price, so decide after you&#8217;ve trained.</p>
+      <p class="lede reveal">Memberships run week to week or month to month. Your first session is half price, so decide after you&#8217;ve trained. Join within 14 days and what you&#8217;ve spent comes off your first payment.</p>
       <div class="cards">
         <div class="card reveal">
           <h3>First Session</h3>
           <div class="price">50% OFF</div>
           <div class="per">$17.50, any session</div>
-          <ul><li>Your first session, half price</li><li>Coached from the first minute</li><li>Join within 14 days and what you&#8217;ve spent comes off your first payment</li></ul>
-          <a class="btn btn-navy" href="https://clients.mindbodyonline.com/classic/ws?studioid=5741808&#038;stype=43&#038;prodid=100062" target="_blank" rel="noopener noreferrer nofollow">Book your first session</a>
+          <a class="btn btn-line" href="https://clients.mindbodyonline.com/classic/ws?studioid=5741808&#038;stype=43&#038;prodid=100062" target="_blank" rel="noopener noreferrer nofollow">Book your first session</a>
         </div>
         <div class="card reveal">
           <h3>2&times; a Week</h3>
           <div class="price">$59</div>
           <div class="per">Per week</div>
-          <ul><li>Two sessions per week</li><li>Lift tracking</li><li>Coach support</li></ul>
-          <a class="btn btn-navy" href="https://clients.mindbodyonline.com/classic/ws?studioid=5741808&#038;stype=40&#038;prodid=101" target="_blank" rel="noopener noreferrer nofollow">Join 2&times; a Week</a>
+          <a class="btn btn-line" href="https://clients.mindbodyonline.com/classic/ws?studioid=5741808&#038;stype=40&#038;prodid=101" target="_blank" rel="noopener noreferrer nofollow">Join 2&times; a Week</a>
         </div>
         <div class="card featured reveal">
           <span class="tag">Most members are here</span>
           <h3>Unlimited</h3>
           <div class="price">$76</div>
           <div class="per">Per week, billed at $329 per month</div>
-          <ul><li>Unlimited sessions</li><li>Lift tracking</li><li>Coach support</li></ul>
           <a class="btn btn-orange" href="https://clients.mindbodyonline.com/classic/ws?studioid=5741808&#038;stype=40&#038;prodid=100" target="_blank" rel="noopener noreferrer nofollow">Join Unlimited</a>
         </div>
       </div>
+      <p class="note reveal">Both memberships include lift tracking and coach support.</p>
       <p class="note reveal">Casual $35, 10-session pack $329, Unlimited + Coaching $549. <a href="{{ site.baseurl }}/memberships/">See all membership options →</a></p>
     </div>
   </section>
@@ -732,7 +678,7 @@ footer a:hover { color: var(--paper); }
 </div>
 
 
-<section id="summit" data-leg="Summit" data-dark>
+<section id="summit" data-dark>
   <div class="photo"><img loading="lazy" width="2560" height="1707" decoding="async" src="{{ site.baseurl }}/wp-content/uploads/2025/11/NO3056_SS125_A2.8_FL18_ISO3200-scaled.jpg" srcset="{{ site.baseurl }}/wp-content/uploads/2025/11/NO3056_SS125_A2.8_FL18_ISO3200-scaled-640w.jpg 640w, {{ site.baseurl }}/wp-content/uploads/2025/11/NO3056_SS125_A2.8_FL18_ISO3200-scaled-1080w.jpg 1080w, {{ site.baseurl }}/wp-content/uploads/2025/11/NO3056_SS125_A2.8_FL18_ISO3200-scaled-1600w.jpg 1600w, {{ site.baseurl }}/wp-content/uploads/2025/11/NO3056_SS125_A2.8_FL18_ISO3200-scaled.jpg 2560w" sizes="(max-width: 767px) 390px, 1440px" alt=""></div>
   <div class="inner">
     <img loading="lazy" width="320" height="169" decoding="async" class="summit-img" src="{{ site.baseurl }}/wp-content/uploads/2026/07/art-summit.png" alt="">
@@ -796,17 +742,10 @@ footer a:hover { color: var(--paper); }
     if (!img.complete) img.addEventListener('load', () => { ridgeSize(); buildTrail(); onScroll(); }, { once: true });
   });
 
-  /* ---------- section state ---------- */
-  const legSections = Array.from(document.querySelectorAll('[data-leg]'));
-  const topbar = document.getElementById('topbar');
+  /* ---------- summit ---------- */
   const summit = document.getElementById('summit');
 
-  function sectionUpdate() {
-    let current = legSections[0];
-    for (const s of legSections) {
-      if (s.getBoundingClientRect().top < vh() * 0.5) current = s;
-    }
-    if (topbar) topbar.classList.toggle('on-dark', current.hasAttribute('data-dark'));
+  function summitUpdate() {
     if (summit.getBoundingClientRect().top < vh() * 0.5) summit.classList.add('arrived');
   }
 
@@ -905,7 +844,7 @@ footer a:hover { color: var(--paper); }
   function onScroll() {
     if (raf) return;
     raf = requestAnimationFrame(() => {
-      ridgeUpdate(); sectionUpdate(); trailUpdate();
+      ridgeUpdate(); summitUpdate(); trailUpdate();
       raf = null;
     });
   }
