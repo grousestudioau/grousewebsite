@@ -84,6 +84,8 @@ seo_head: |
 @media(max-width:768px){.gct .gct-detail-row{gap:16px!important;}.gct .gct-detail-label{width:72px!important;}
   .gct .gct-hours{gap:4px 16px!important;}}
 .gct .gct-hours+.gct-detail-note{margin-top:10px!important;}
+/* the narrowest phones: the label goes above, so a time range stays on one line */
+@media(max-width:360px){.gct .gct-detail-row{flex-direction:column!important;gap:2px!important;}}
 
 /* form */
 .gct .gct-form{display:flex!important;flex-direction:column!important;gap:16px!important;}
