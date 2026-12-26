@@ -112,6 +112,7 @@ h1, h2, h3 {
   margin: 0 auto; padding: calc(var(--hdr-h, 74px) + 40px) 26px 148px;
 }
 .hero h1 { font-size: clamp(44px, 8.4vw, 122px); color: var(--white); max-width: 10.284em; }
+@media (max-width: 375px) { .hero h1 { font-size: calc((100vw - 52px) / 7.3); } } /* "out there." stays on the screen at 320 */
 .hero h1 .out { color: var(--orange); }
 .hero .sub { margin-top: 22px; font-size: 19px; max-width: 66ch; color: rgba(244,241,234,0.88); }
 .hero .startline { margin-top: 44px; }
