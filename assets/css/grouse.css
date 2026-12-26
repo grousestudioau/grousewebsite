@@ -29,12 +29,14 @@ html,body{overflow-x:clip}
 :is(.gsn,.gmb,.gct) details.faq-card>p{padding:0 20px 20px!important;margin:0!important;}
 @media (prefers-reduced-motion: reduce){:is(.gsn,.gmb,.gct) details.faq-card>summary::after{transition:none!important;}}
 
-/* Header (25 Dec 2026). One filled button in view: the booking button is an outline while the hero
-   is on screen and fills once you're past it (the script in _layouts/default.html adds is-past).
-   Same box either way. On a phone the button is inside the menu, which covers the hero, so it
-   stays filled. Page not found has its own button, so the header's stays an outline there. */
+/* Header (25 Dec 2026). One filled button in view: where the hero has its own button (or the page
+   opens on the contact form), the booking button is an outline while the hero is on screen and
+   fills once you're past it (the script in _layouts/default.html adds is-past). A hero with no
+   button leaves it filled, so every page has one to press. Same box either way. On a phone the
+   button is inside the menu, which covers the hero, so it stays filled. Page not found has its
+   own button, so the header's stays an outline there. */
 @media (min-width:961px){
-body.page:not(.page-template-page-text) .site-header:not(.is-past) .site-nav__cta:not(:hover),
+body.page:has(section[class$="hero"] a[class*="btn"],.gct-form) .site-header:not(.is-past) .site-nav__cta:not(:hover),
 body.error404 .site-nav__cta:not(:hover){background:transparent;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .45)}
 }
 body.error404{min-height:100vh;display:flex;flex-direction:column}
