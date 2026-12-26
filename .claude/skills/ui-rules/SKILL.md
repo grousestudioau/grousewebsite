@@ -19,7 +19,7 @@ Josh sent these on 26 December 2026 and they were applied to every page of both 
 
 ## Goes
 
-6. **A fact said twice on a page.** Keep the place where someone decides.
+6. **A fact said twice on a page.** Keep the place where someone decides. A small table at the top gives one "From" price; the list of prices sits beside the choice. (Josh on SISU's Term 1, 26 December: "I don't think we needed to have all the prices listed in the small table".)
 7. **A slogan as a section heading.** Say what the section is: "What you get", "Prices", "Questions". A plate or eyebrow over a heading goes, except where it's the page's name and the heading doesn't say it.
 8. **01, 02, 03.** Steps in order can have 1, 2, 3 if the order needs saying. Reasons get none.
 9. **A second filled button in view.** The header's booking button is outlined while the first screen is showing and filled after it. In a section, one filled button, the rest outlined or links, all one size. Several buttons that do the same thing become one.
