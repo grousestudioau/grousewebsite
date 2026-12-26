@@ -112,7 +112,9 @@ seo_head: |
 .gmb .gmb-casual a{white-space:nowrap!important;}
 .gmb .gmb-casual a strong{color:var(--orange)!important;}
 
-@media(max-width:340px){.gmb h1{font-size:1.8rem!important;}.gmb .gmb-price{font-size:2.2rem!important;}}
+/* "For out there." on one line, down to a 320px screen */
+@media(max-width:374px){.gmb h1{font-size:calc((100vw - 48px)/10.1)!important;}}
+@media(max-width:340px){.gmb .gmb-price{font-size:2.2rem!important;}}
 
 /* coaching: one card across the row, its columns in line with the three above */
 @media(min-width:861px){.gmb .gmb-card-wide{display:grid!important;grid-template-columns:repeat(3,1fr)!important;column-gap:78px!important;}
