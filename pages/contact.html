@@ -108,7 +108,7 @@ seo_head: |
   cursor:pointer!important;transition:background .2s!important;align-self:flex-start!important;}
 .gct .gct-submit:hover{background:#FF8A5C!important;}
 .gct .gct-submit:disabled{opacity:.6!important;cursor:not-allowed!important;}
-.gct .gct-form-status{font-size:.92rem!important;line-height:1.5!important;margin-top:4px!important;}
+.gct .gct-form-status{font-size:.92rem!important;line-height:1.5!important;margin-top:4px!important;scroll-margin-bottom:24px!important;}
 .gct .gct-form-status.success{color:#2a7a4b!important;}
 .gct .gct-form-status.error{color:#c0392b!important;}
 .gct .gct-hp{position:absolute!important;left:-9999px!important;top:auto!important;
@@ -217,7 +217,7 @@ seo_head: |
               <input type="text" id="gct-company" name="company" tabindex="-1" autocomplete="off">
             </div>
             <button type="submit" class="gct-submit">Send message</button>
-            <div class="gct-form-status" id="gctFormStatus"></div>
+            <div class="gct-form-status" id="gctFormStatus" role="status"></div>
           </form>
         </div>
 
@@ -308,6 +308,7 @@ document.getElementById('gctContactForm').addEventListener('submit', async funct
   } finally {
     btn.disabled = false;
     btn.textContent = 'Send message';
+    status.scrollIntoView({ block: 'nearest' }); // the line sits under the button, which can be at the very bottom of the window
   }
 });
 </script>
