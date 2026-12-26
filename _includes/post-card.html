@@ -3,6 +3,6 @@
 <div class="post-card__body">
 {% unless page.category_slug %}{% assign c = include.post.categories | first %}{% if c %}<span class="post-card__cat">{{ site.data.categories[c] | default: c }}</span>{% endif %}{% endunless %}
 <h2><a href="{{ site.baseurl }}{{ include.post.url }}">{{ include.post.title }}</a></h2>
-<p class="post-card__excerpt">{{ include.post.excerpt | strip_html | truncatewords: 30, "&hellip;" | replace: ".…", "." | replace: ",…", "…" }}</p>
+<p class="post-card__excerpt">{{ include.post.excerpt | strip_html | replace: ":“", ": “" | replace: ".”", ".” " | truncatewords: 30, "&hellip;" | replace: ".…", "." | replace: ",…", "…" }}</p>
 </div>
 </article>
