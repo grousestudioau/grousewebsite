@@ -52,16 +52,10 @@ seo_head: |
 .gsn p{margin:0!important;}
 .gsn img{max-width:100%!important;height:auto!important;display:block!important;}
 .gsn .gsn-wrap{max-width:1100px!important;margin:0 auto!important;padding:0 40px!important;}
-.gsn .gsn-wrap-narrow{max-width:720px!important;margin:0 auto!important;padding:0 40px!important;}
-@media(max-width:768px){.gsn .gsn-wrap,.gsn .gsn-wrap-narrow{padding:0 24px!important;}}
+@media(max-width:768px){.gsn .gsn-wrap{padding:0 24px!important;}}
 .gsn section{padding:84px 0!important;}
 @media(max-width:768px){.gsn section{padding:56px 0!important;}}
 
-.gsn .gsn-plate{display:inline-block!important;background:var(--navy)!important;color:var(--bg)!important;
-  font-family:"geom-graphic","geom-fb",sans-serif!important;font-weight:600!important;font-size:.78rem!important;
-  letter-spacing:.14em!important;text-transform:uppercase!important;padding:7px 26px 7px 16px!important;
-  clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%)!important;
-  transform:rotate(-1.2deg)!important;margin-bottom:18px!important;}
 .gsn .gsn-btn{display:inline-block!important;background:var(--orange)!important;color:#fff!important;
   font-size:1rem!important;font-weight:600!important;text-decoration:none!important;padding:15px 32px!important;
   border-radius:3px!important;transition:background .2s!important;}
@@ -74,54 +68,37 @@ seo_head: |
   background-image:url('{{ site.baseurl }}/wp-content/uploads/2026/07/mums-hero-NO4575.jpg')!important;
   background-size:cover!important;background-position:center top!important;opacity:.20!important;}
 .gsn .gsn-hero .gsn-wrap{position:relative!important;}
-.gsn .gsn-hero .gsn-plate{background:var(--orange)!important;color:#fff!important;}
 .gsn .gsn-paused{background:var(--bg)!important;color:var(--navy)!important;font-weight:500!important;
-  line-height:1.45!important;max-width:520px!important;padding:14px 18px!important;margin-bottom:24px!important;border-radius:4px!important;}
+  line-height:1.45!important;display:inline-block!important;padding:14px 18px!important;margin-bottom:24px!important;border-radius:4px!important;}
 .gsn .gsn-hero h1{color:#fff!important;margin-bottom:14px!important;max-width:760px!important;}
 .gsn .gsn-hero h1 em{font-style:normal!important;color:var(--orange)!important;}
 .gsn .gsn-hero-sub{font-size:1.1rem!important;line-height:1.6!important;
-  color:rgba(255,255,255,.72)!important;max-width:580px!important;margin-bottom:30px!important;}
-.gsn .gsn-hero-meta{display:flex!important;gap:24px!important;flex-wrap:wrap!important;margin-top:26px!important;}
-.gsn .gsn-hero-meta span{font-family:'Rajdhani',sans-serif!important;font-size:.78rem!important;
-  letter-spacing:.05em!important;text-transform:uppercase!important;
-  color:rgba(255,255,255,.55)!important;display:flex!important;align-items:center!important;gap:8px!important;}
-.gsn .gsn-hero-meta span::before{content:''!important;width:9px!important;height:9px!important;
-  border-radius:50%!important;border:2px solid var(--orange)!important;flex-shrink:0!important;}
+  color:rgba(255,255,255,.72)!important;margin-bottom:30px!important;}
 @media(max-width:768px){.gsn .gsn-hero{padding:104px 0 60px!important;}
   .gsn .gsn-hero .gsn-btn{width:100%!important;text-align:center!important;}}
 
 /* what a session is like */
-.gsn .gsn-get{background:var(--bg)!important;border-bottom:1px solid var(--rule)!important;}
-.gsn .gsn-get .gsn-plate{background:var(--navy)!important;color:var(--bg)!important;}
-.gsn .gsn-get h2{margin-bottom:40px!important;}
+.gsn .gsn-get{background:var(--bg)!important;}
+.gsn .gsn-get h2,.gsn .gsn-faq h2{margin-bottom:32px!important;}
 .gsn .gsn-get-grid{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:16px!important;}
 @media(max-width:768px){.gsn .gsn-get-grid{grid-template-columns:1fr!important;}}
 .gsn .gsn-get-card{background:#fff!important;border:1px solid var(--rule)!important;
-  border-radius:4px!important;padding:36px 30px!important;position:relative!important;}
-.gsn .gsn-get-card::before{content:''!important;position:absolute!important;top:-9px!important;left:26px!important;
-  width:15px!important;height:24px!important;border-radius:3px 4px 3px 5px!important;
-  background:var(--orange)!important;transform:rotate(-4deg)!important;}
-.gsn .gsn-get-num{display:block!important;font-family:'Rajdhani',sans-serif!important;
-  font-size:.78rem!important;letter-spacing:.1em!important;text-transform:uppercase!important;
-  color:var(--light)!important;margin-bottom:14px!important;}
+  border-radius:4px!important;padding:32px 30px!important;}
 .gsn .gsn-get-card h3{margin-bottom:10px!important;}
 .gsn .gsn-get-card p{font-size:1rem!important;color:var(--mid)!important;}
 .gsn .gsn-get-card strong{color:var(--navy)!important;}
 
 /* made for after birth */
-.gsn .gsn-expect{background:var(--bg-warm)!important;border-bottom:1px solid var(--rule)!important;}
+.gsn .gsn-expect{background:var(--bg-warm)!important;}
 .gsn .gsn-expect-inner{display:grid!important;grid-template-columns:1fr 1fr!important;
   gap:64px!important;align-items:center!important;}
 @media(max-width:768px){.gsn .gsn-expect-inner{grid-template-columns:1fr!important;gap:40px!important;}}
-.gsn .gsn-expect h2{margin-bottom:8px!important;}
+.gsn .gsn-expect h2{margin-bottom:12px!important;}
 .gsn .gsn-expect h2 em{font-style:normal!important;color:#FF6633!important;}
-.gsn .gsn-expect-list{list-style:none!important;margin:28px 0 0!important;padding:0!important;}
-.gsn .gsn-expect-list li{padding:22px 0!important;border-bottom:1px solid var(--rule)!important;
-  display:grid!important;grid-template-columns:38px 1fr!important;gap:16px!important;align-items:start!important;}
-.gsn .gsn-expect-list li:first-child{border-top:1px solid var(--rule)!important;}
-.gsn .gsn-expect-list li:last-child{border-bottom:none!important;padding-bottom:0!important;}
-.gsn .gsn-step-num{font-family:'Rajdhani',sans-serif!important;
-  font-size:.95rem!important;font-weight:500!important;color:var(--orange)!important;padding-top:3px!important;}
+.gsn .gsn-expect-list{list-style:none!important;margin:0!important;padding:0!important;}
+.gsn .gsn-expect-list li{padding:22px 0!important;}
+.gsn .gsn-expect-list li+li{border-top:1px solid var(--rule)!important;}
+.gsn .gsn-expect-list li:last-child{padding-bottom:0!important;}
 .gsn .gsn-expect-list li h3{font-size:1.05rem!important;margin-bottom:6px!important;line-height:1.35!important;}
 .gsn .gsn-expect-list li p{font-size:1rem!important;color:var(--mid)!important;}
 .gsn .gsn-expect-img{border-radius:4px!important;overflow:hidden!important;aspect-ratio:4/5!important;position:relative!important;}
@@ -130,70 +107,15 @@ seo_head: |
 .gsn .gsn-expect-img img{width:100%!important;height:100%!important;object-fit:cover!important;}
 @media(max-width:768px){.gsn .gsn-expect-img{aspect-ratio:4/3!important;order:-1!important;}}
 
-/* ways in — offer cards */
-.gsn .gsn-offer{background:var(--bg)!important;border-bottom:1px solid var(--rule)!important;}
-.gsn .gsn-offer .gsn-plate{background:var(--navy)!important;color:var(--bg)!important;}
-.gsn .gsn-offer-head{margin-bottom:40px!important;}
-.gsn .gsn-offer-head h2{margin-bottom:12px!important;}
-.gsn .gsn-offer-head p{font-size:1.05rem!important;color:var(--mid)!important;max-width:560px!important;}
-.gsn .gsn-offer-grid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:16px!important;}
-@media(max-width:768px){.gsn .gsn-offer-grid{grid-template-columns:1fr!important;}}
-.gsn .gsn-offer-card{border-radius:4px!important;padding:36px 30px!important;
-  display:flex!important;flex-direction:column!important;}
-.gsn .gsn-offer-card-feat{background:var(--navy)!important;color:#fff!important;}
-.gsn .gsn-offer-card-light{background:#fff!important;border:1px solid var(--rule)!important;color:var(--navy)!important;}
-.gsn .gsn-offer-tier{display:block!important;font-family:"geom-graphic","geom-fb",sans-serif!important;font-size:.8rem!important;
-  font-weight:600!important;letter-spacing:.14em!important;text-transform:uppercase!important;
-  color:#FF6633!important;margin-bottom:14px!important;}
-.gsn .gsn-offer-card-feat .gsn-offer-tier{color:rgba(255,255,255,.8)!important;}
-.gsn .gsn-offer-price{font-family:"geom-graphic","geom-fb",sans-serif!important;font-size:2.7rem!important;font-weight:700!important;
-  line-height:1!important;color:var(--navy)!important;margin-bottom:22px!important;}
-.gsn .gsn-offer-card-feat .gsn-offer-price{color:#fff!important;}
-.gsn .gsn-offer-period{display:block!important;font-family:'Rajdhani',sans-serif!important;font-size:.78rem!important;
-  letter-spacing:.04em!important;text-transform:uppercase!important;color:var(--light)!important;margin-bottom:22px!important;}
-.gsn .gsn-offer-card-feat .gsn-offer-period{color:rgba(255,255,255,.6)!important;}
-.gsn .gsn-offer-card p{font-size:1rem!important;line-height:1.7!important;color:var(--mid)!important;
-  margin-bottom:26px!important;flex:1!important;}
-.gsn .gsn-offer-card-feat p{color:rgba(255,255,255,.72)!important;}
-.gsn .gsn-offer-card p strong{color:var(--navy)!important;font-weight:600!important;}
-.gsn .gsn-offer-card-feat p strong{color:#fff!important;}
-.gsn .gsn-offer-btn{display:block!important;text-align:center!important;font-size:.95rem!important;font-weight:600!important;
-  text-decoration:none!important;padding:14px 24px!important;border-radius:3px!important;transition:.2s!important;}
-.gsn .gsn-offer-btn-orange{background:var(--orange)!important;color:#fff!important;}
-.gsn .gsn-offer-btn-orange:hover{background:#FF8A5C!important;color:#fff!important;}
-.gsn .gsn-offer-btn-outline{background:transparent!important;color:var(--navy)!important;border:1px solid rgba(45,48,71,.3)!important;}
-.gsn .gsn-offer-btn-outline:hover{background:var(--navy)!important;color:#fff!important;border-color:var(--navy)!important;}
-
-/* details + faq */
-.gsn .gsn-details{background:var(--bg-warm)!important;border-bottom:1px solid var(--rule)!important;}
-.gsn .gsn-details .gsn-plate{background:var(--navy)!important;color:var(--bg)!important;}
-.gsn .gsn-details h2{margin-bottom:32px!important;}
-.gsn .gsn-details-row{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:16px!important;margin-bottom:44px!important;}
-@media(max-width:768px){.gsn .gsn-details-row{grid-template-columns:1fr!important;}}
-.gsn .gsn-detail{background:#fff!important;border:1px solid var(--rule)!important;border-radius:4px!important;padding:26px 28px!important;}
-.gsn .gsn-detail-label{display:block!important;font-family:'Rajdhani',sans-serif!important;font-size:.72rem!important;
-  letter-spacing:.1em!important;text-transform:uppercase!important;color:var(--mid)!important;margin-bottom:10px!important;}
-.gsn .gsn-detail-val{font-family:"geom-graphic","geom-fb",'GrouseText','Barlow',sans-serif!important;font-weight:700!important;
-  text-transform:uppercase!important;font-size:1.15rem!important;color:var(--navy)!important;line-height:1.15!important;}
-.gsn .gsn-perks{background:#fff!important;border:1px solid var(--rule)!important;border-radius:4px!important;
-  padding:26px 28px!important;margin-bottom:44px!important;}
-.gsn .gsn-perks .gsn-detail-label{margin-bottom:10px!important;}
-.gsn .gsn-perks p{font-size:1rem!important;line-height:1.7!important;color:var(--mid)!important;}
-.gsn .gsn-faq-item{padding:24px 0!important;border-bottom:1px solid var(--rule)!important;}
-.gsn .gsn-faq-item:first-of-type{border-top:1px solid var(--rule)!important;}
+/* questions */
+.gsn .gsn-faq{background:var(--bg)!important;}
 .gsn .gsn-faq-q{font-family:"geom-graphic","geom-fb",sans-serif!important;font-weight:700!important;text-transform:uppercase!important;
-  font-size:1rem!important;letter-spacing:.02em!important;color:var(--navy)!important;margin-bottom:8px!important;}
+  font-size:1rem!important;letter-spacing:.02em!important;color:var(--navy)!important;}
 .gsn .gsn-faq-a{font-size:1rem!important;line-height:1.7!important;color:var(--mid)!important;}
-.gsn .gsn-faq-a a{color:#FF6633!important;text-decoration:none!important;}
 
 /* close */
 .gsn .gsn-close{background:var(--navy)!important;text-align:center!important;}
-.gsn .gsn-close h2{color:#fff!important;max-width:560px!important;margin:0 auto 12px!important;}
-.gsn .gsn-close h2 em{font-style:normal!important;color:var(--orange)!important;}
-.gsn .gsn-close p{font-size:1.05rem!important;color:rgba(255,255,255,.55)!important;max-width:460px!important;margin:0 auto 32px!important;}
-.gsn .gsn-close-link{display:inline-block!important;margin-top:40px!important;
-  font-size:.92rem!important;color:rgba(255,255,255,.6)!important;text-decoration:none!important;}
-.gsn .gsn-close-link:hover{color:#fff!important;}
+.gsn .gsn-close h2{color:#fff!important;text-wrap:balance!important;margin:0 0 32px!important;}
 @media(max-width:768px){.gsn .gsn-close .gsn-btn{width:100%!important;max-width:400px!important;}}
 </style>
 
@@ -204,7 +126,7 @@ seo_head: |
     <div class="gsn-wrap">
       <p class="gsn-paused">Mums &amp; Bubs is on pause. It may come back in 2027 if enough mums want it.</p>
       <h1>Get strong with your <em>bub</em> in the room.</h1>
-      <p class="gsn-hero-sub">A coached weights session for mums, Wednesday mornings at Hawthorn East. Bring your bub and they stay in the room with you while you train. You work at your own level and you&#8217;re out inside an hour.</p>
+      <p class="gsn-hero-sub">A coached weights session for mums at Hawthorn East.</p>
       <a href="{{ site.baseurl }}/contact/" class="gsn-btn">Register your interest</a>
     </div>
   </section>
@@ -212,8 +134,7 @@ seo_head: |
   
   <section class="gsn-get">
     <div class="gsn-wrap">
-      <span class="gsn-plate">What a session is like</span>
-      <h2>Bring the bub and do the work.</h2>
+      <h2>What a session is like.</h2>
       <div class="gsn-get-grid">
         <div class="gsn-get-card">
           <h3>They stay with you</h3>
@@ -239,25 +160,16 @@ seo_head: |
           <h2>Made for <em>after birth.</em></h2>
           <ul class="gsn-expect-list">
             <li>
-              <span class="gsn-step-num">01</span>
-              <div>
-                <h3>Postpartum mums</h3>
-                <p>Every session is built for recovery after having a baby, so it&#8217;s postpartum only. If you&#8217;re currently pregnant, this isn&#8217;t the right fit for you right now.</p>
-              </div>
+              <h3>Postpartum mums</h3>
+              <p>Every session is built for recovery after having a baby, so it&#8217;s postpartum only. If you&#8217;re currently pregnant, this isn&#8217;t the right fit for you right now.</p>
             </li>
             <li>
-              <span class="gsn-step-num">02</span>
-              <div>
-                <h3>Any stage, any fitness level</h3>
-                <p>First baby or fourth, you&#8217;re welcome, and you don&#8217;t need to have trained before. The weight and the difficulty are yours to set.</p>
-              </div>
+              <h3>Any stage, any fitness level</h3>
+              <p>First baby or fourth, you&#8217;re welcome, and you don&#8217;t need to have trained before. The weight and the difficulty are yours to set.</p>
             </li>
             <li>
-              <span class="gsn-step-num">03</span>
-              <div>
-                <h3>Built around your recovery</h3>
-                <p>We ease into deep core and pelvic floor work, and modify around ab separation and c-section or vaginal birth recovery. Have your postnatal check first and tell the coach anything to work around.</p>
-              </div>
+              <h3>Built around your recovery</h3>
+              <p>We ease into deep core and pelvic floor work, and modify around ab separation and c-section or vaginal birth recovery. Have your postnatal check first and tell the coach anything to work around.</p>
             </li>
           </ul>
         </div>
@@ -269,79 +181,16 @@ seo_head: |
   </section>
 
   
-  <section class="gsn-offer">
+  <section class="gsn-faq">
     <div class="gsn-wrap">
-      <div class="gsn-offer-head">
-        <h2>Come once for free.</h2>
-        <p>Try a session before you spend anything. After that it&#8217;s a casual drop-in, or book in with ClassPass.</p>
-      </div>
-      <div class="gsn-offer-grid">
-
-        <div class="gsn-offer-card gsn-offer-card-feat">
-          <span class="gsn-offer-tier">Try a session</span>
-          <div class="gsn-offer-price">Free</div>
-          <p>Come in with your bub and see how a session feels before you spend a cent. Just book a Wednesday and turn up.</p>
-          <a href="{{ site.baseurl }}/contact/" class="gsn-offer-btn gsn-offer-btn-orange">Register your interest</a>
-        </div>
-
-        <div class="gsn-offer-card gsn-offer-card-light">
-          <span class="gsn-offer-tier">Casual drop-in</span>
-          <div class="gsn-offer-price">$35</div>
-          <p>Come whenever suits, pay as you go. <strong>$35 a session</strong>, or book in with your ClassPass credits.</p>
-          <a href="{{ site.baseurl }}/contact/" class="gsn-offer-btn gsn-offer-btn-outline">Register your interest</a>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  
-  <section class="gsn-details">
-    <div class="gsn-wrap">
-      <h2>Before you come in.</h2>
-      <div class="gsn-details-row">
-        <div class="gsn-detail">
-          <span class="gsn-detail-label">When</span>
-          <div class="gsn-detail-val">Wednesdays<br>10:30am</div>
-        </div>
-        <div class="gsn-detail">
-          <span class="gsn-detail-label">Where</span>
-          <div class="gsn-detail-val">Hawthorn<br>East</div>
-        </div>
-        <div class="gsn-detail">
-          <span class="gsn-detail-label">Who</span>
-          <div class="gsn-detail-val">You and<br>your bub</div>
-        </div>
-      </div>
-
-      <div class="gsn-perks">
-        <span class="gsn-detail-label">Member perks</span>
-        <p>Members get 15% off LSKD for maternity and everyday training gear, plus member rates with local physios and remedial massage.</p>
-      </div>
-
-      <details class="gsn-faq-item faq-card">
+      <h2>Common questions.</h2>
+      <details class="faq-card">
         <summary class="gsn-faq-q">Do I have to bring my bub?</summary>
         <p class="gsn-faq-a">Bring them or come solo, whatever works that week. If you do bring them, pack a mat for them to lie on.</p>
       </details>
-      <details class="gsn-faq-item faq-card">
-        <summary class="gsn-faq-q">What if my bub needs me mid-session?</summary>
-        <p class="gsn-faq-a">Feed or change them, then step back in when you&#8217;re ready.</p>
-      </details>
-      <details class="gsn-faq-item faq-card">
+      <details class="faq-card">
         <summary class="gsn-faq-q">How old can my bub be?</summary>
         <p class="gsn-faq-a">Bring them from newborn right up until they start walking. Once they&#8217;re on their feet it&#8217;s time to graduate them out, since the studio sits close to the road and that keeps everyone safe.</p>
-      </details>
-      <details class="gsn-faq-item faq-card">
-        <summary class="gsn-faq-q">I&#8217;ve never trained before, is that okay?</summary>
-        <p class="gsn-faq-a">Yes. A coach runs the whole session and scales every exercise to your level, so you can walk in knowing nothing.</p>
-      </details>
-      <details class="gsn-faq-item faq-card">
-        <summary class="gsn-faq-q">What does it cost?</summary>
-        <p class="gsn-faq-a">Your first session is free. After that it&#8217;s $35 a casual session, or book in with your ClassPass credits.</p>
-      </details>
-      <details class="gsn-faq-item faq-card">
-        <summary class="gsn-faq-q">Anything to sort before my first one?</summary>
-        <p class="gsn-faq-a">If you&#8217;re returning after birth, have your postnatal check and let the coach know about a c-section, ab separation, or anything else to work around.</p>
       </details>
     </div>
   </section>
@@ -349,8 +198,7 @@ seo_head: |
   
   <section class="gsn-close">
     <div class="gsn-wrap">
-      <h2>Come train with your <em>bub.</em></h2>
-      <p>Wednesdays, 10:30am, Hawthorn East. Your first session is free.</p>
+      <h2>Want Mums &amp; Bubs back?</h2>
       <a href="{{ site.baseurl }}/contact/" class="gsn-btn">Register your interest</a>
     </div>
   </section>
