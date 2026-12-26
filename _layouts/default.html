@@ -28,7 +28,7 @@
   var t=document.querySelector('.site-header__toggle'),n=document.getElementById('site-nav');
   if(t&&n){t.addEventListener('click',function(){var open=n.classList.toggle('is-open');document.body.classList.toggle('nav-open',open);t.setAttribute('aria-expanded',open?'true':'false')})}
   var hdr=document.querySelector('.site-header');
-  if(hdr){var onScroll=function(){hdr.classList.toggle('is-scrolled',window.scrollY>10)};onScroll();window.addEventListener('scroll',onScroll,{passive:true})}
+  if(hdr){var onScroll=function(){hdr.classList.toggle('is-scrolled',window.scrollY>10);hdr.classList.toggle('is-past',window.scrollY>window.innerHeight*.75)};onScroll();window.addEventListener('scroll',onScroll,{passive:true})}
 })();
 </script>
 </body>

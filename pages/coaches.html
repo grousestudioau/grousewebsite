@@ -49,11 +49,6 @@ seo_head: |
 .gco .gco-wrap{max-width:1100px!important;margin:0 auto!important;padding:0 40px!important;}
 @media(max-width:768px){.gco .gco-wrap{padding:0 24px!important;}}
 
-.gco .gco-plate{display:inline-block!important;background:var(--navy)!important;color:var(--bg)!important;
-  font-family:"geom-graphic","geom-fb",sans-serif!important;font-weight:600!important;font-size:.78rem!important;
-  letter-spacing:.14em!important;text-transform:uppercase!important;padding:7px 26px 7px 16px!important;
-  clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%)!important;
-  transform:rotate(-1.2deg)!important;margin-bottom:18px!important;}
 .gco .gco-btn{display:inline-block!important;background:var(--orange)!important;color:#fff!important;
   font-size:1rem!important;font-weight:600!important;text-decoration:none!important;padding:15px 32px!important;
   border-radius:3px!important;transition:background .2s!important;}
@@ -61,12 +56,11 @@ seo_head: |
 
 /* hero */
 .gco .gco-hero{background:var(--navy)!important;padding:116px 0 72px!important;}
-.gco .gco-hero .gco-plate{background:var(--orange)!important;color:#fff!important;}
 .gco .gco-hero h1{color:#fff!important;margin-bottom:18px!important;max-width:720px!important;}
 .gco .gco-hero h1 em{font-style:normal!important;color:var(--orange)!important;}
 .gco .gco-hero-intro{font-size:1.1rem!important;line-height:1.65!important;
   color:rgba(255,255,255,.7)!important;max-width:560px!important;}
-@media(max-width:768px){.gco .gco-hero{padding:104px 0 56px!important;}}
+@media(max-width:768px){.gco .gco-hero{padding:104px 0 56px!important;}.gco .gco-hero h1 br{display:none!important;}}
 
 /* coaches */
 .gco .gco-coaches{background:var(--bg)!important;}
@@ -82,30 +76,21 @@ seo_head: |
   border-radius:4px!important;}
 .gco .gco-coach-photo::after{content:''!important;position:absolute!important;inset:0!important;
   box-shadow:inset 0 0 34px rgba(35,38,57,.22)!important;border-radius:4px!important;pointer-events:none!important;}
-@media(max-width:768px){.gco .gco-coach-photo{max-width:300px!important;}}
+@media(max-width:768px){.gco .gco-coach-photo{max-width:400px!important;}}
 .gco .gco-coach-name{font-size:clamp(1.6rem,2.5vw,2rem)!important;margin-bottom:6px!important;}
 .gco .gco-coach-role{display:block!important;font-family:'Rajdhani',sans-serif!important;font-size:.76rem!important;
   font-weight:500!important;letter-spacing:.1em!important;text-transform:uppercase!important;color:#FF6633!important;
   margin-bottom:24px!important;}
 .gco .gco-coach-bio{font-size:1rem!important;line-height:1.75!important;color:var(--mid)!important;
   margin-bottom:16px!important;}
-.gco .gco-coach-bio:last-of-type{margin-bottom:26px!important;}
+.gco .gco-coach-bio:last-of-type{margin-bottom:0!important;}
 .gco .gco-coach-bio strong{color:var(--navy)!important;font-weight:600!important;}
-.gco .gco-out{display:block!important;font-family:'Rajdhani',sans-serif!important;font-size:.72rem!important;
-  font-weight:500!important;letter-spacing:.1em!important;text-transform:uppercase!important;
-  color:var(--mid)!important;margin-bottom:10px!important;}
-.gco .gco-coach-details{display:flex!important;flex-wrap:wrap!important;gap:8px!important;}
-.gco .gco-coach-detail{font-size:.85rem!important;font-weight:500!important;color:var(--mid)!important;
-  background:var(--bg-warm)!important;border:1px solid var(--rule)!important;
-  padding:6px 14px!important;border-radius:3px!important;}
 
 /* close */
 .gco .gco-close{background:var(--navy)!important;padding:84px 0!important;text-align:center!important;}
 .gco .gco-close h2{font-size:clamp(1.5rem,2.7vw,2.1rem)!important;color:#fff!important;
-  max-width:600px!important;margin:0 auto 12px!important;}
+  max-width:600px!important;margin:0 auto 32px!important;}
 .gco .gco-close h2 em{font-style:normal!important;color:var(--orange)!important;}
-.gco .gco-close-sub{font-size:1.05rem!important;color:rgba(255,255,255,.55)!important;
-  max-width:460px!important;margin:0 auto 32px!important;}
 @media(max-width:768px){.gco .gco-close .gco-btn{width:100%!important;max-width:400px!important;}}
 </style>
 
@@ -114,7 +99,7 @@ seo_head: |
   
   <section class="gco-hero">
     <div class="gco-wrap">
-      <h1>The people who<br>built <em>Grouse.</em></h1>
+      <h1>The people who <br>built <em>Grouse.</em></h1>
       <p class="gco-hero-intro">Josh founded Grouse; Ben came on as an owner because he believes in what it&#8217;s building. The two of them write the programming, coach the sessions, and train alongside everyone else most days of the week. Both are dads, fitting real training around real family life. Ask either what they&#8217;re training for, and they&#8217;ll have an answer.</p>
     </div>
   </section>
@@ -127,21 +112,13 @@ seo_head: |
       <div class="gco-coach">
         <div class="gco-coach-inner">
           <div class="gco-coach-photo">
-            <img width="2537" height="2537" decoding="async" src="{{ site.baseurl }}/wp-content/uploads/2025/06/Josh_2025_Square.jpg" srcset="{{ site.baseurl }}/wp-content/uploads/2025/06/Josh_2025_Square-640w.jpg 640w, {{ site.baseurl }}/wp-content/uploads/2025/06/Josh_2025_Square-1080w.jpg 1080w, {{ site.baseurl }}/wp-content/uploads/2025/06/Josh_2025_Square-1600w.jpg 1600w, {{ site.baseurl }}/wp-content/uploads/2025/06/Josh_2025_Square.jpg 2537w" sizes="(max-width: 767px) 300px, 340px" alt="Josh Chiodo">
+            <img width="2537" height="2537" decoding="async" src="{{ site.baseurl }}/wp-content/uploads/2025/06/Josh_2025_Square.jpg" srcset="{{ site.baseurl }}/wp-content/uploads/2025/06/Josh_2025_Square-640w.jpg 640w, {{ site.baseurl }}/wp-content/uploads/2025/06/Josh_2025_Square-1080w.jpg 1080w, {{ site.baseurl }}/wp-content/uploads/2025/06/Josh_2025_Square-1600w.jpg 1600w, {{ site.baseurl }}/wp-content/uploads/2025/06/Josh_2025_Square.jpg 2537w" sizes="(max-width: 448px) calc(100vw - 48px), (max-width: 768px) 400px, 340px" alt="Josh Chiodo">
           </div>
           <div>
             <h2 class="gco-coach-name">Josh Chiodo</h2>
             <span class="gco-coach-role">Head Coach &amp; Founder</span>
             <p class="gco-coach-bio">Josh trains for things with start lines: ultra marathons, marathons, halves, Spartans, trail running. He&#8217;s still out most weeks for multiple runs, and in for multiple sessions at Grouse alongside everyone else. Running and lifting in equal measure, because training more than one thing keeps you better for longer.</p>
             <p class="gco-coach-bio">He started Grouse to build the gym he couldn&#8217;t find: good programming, honest coaching, people treated like adults. <strong>As a coach he works with the whole picture</strong>: how you move, and how training fits your life. He works out what each person needs and coaches to it.</p>
-            <span class="gco-out">Out there</span>
-            <div class="gco-coach-details">
-              <span class="gco-coach-detail">Ultra marathons</span>
-              <span class="gco-coach-detail">Marathons &amp; halves</span>
-              <span class="gco-coach-detail">Spartans</span>
-              <span class="gco-coach-detail">Trail running</span>
-              <span class="gco-coach-detail">Dad</span>
-            </div>
           </div>
         </div>
       </div>
@@ -150,20 +127,13 @@ seo_head: |
       <div class="gco-coach">
         <div class="gco-coach-inner">
           <div class="gco-coach-photo">
-            <img width="2560" height="2560" decoding="async" src="{{ site.baseurl }}/wp-content/uploads/2025/06/Ben_2025_Square-scaled.jpg" srcset="{{ site.baseurl }}/wp-content/uploads/2025/06/Ben_2025_Square-scaled-640w.jpg 640w, {{ site.baseurl }}/wp-content/uploads/2025/06/Ben_2025_Square-scaled-1080w.jpg 1080w, {{ site.baseurl }}/wp-content/uploads/2025/06/Ben_2025_Square-scaled-1600w.jpg 1600w, {{ site.baseurl }}/wp-content/uploads/2025/06/Ben_2025_Square-scaled.jpg 2560w" sizes="(max-width: 767px) 300px, 340px" alt="Ben Plowman">
+            <img width="2560" height="2560" decoding="async" src="{{ site.baseurl }}/wp-content/uploads/2025/06/Ben_2025_Square-scaled.jpg" srcset="{{ site.baseurl }}/wp-content/uploads/2025/06/Ben_2025_Square-scaled-640w.jpg 640w, {{ site.baseurl }}/wp-content/uploads/2025/06/Ben_2025_Square-scaled-1080w.jpg 1080w, {{ site.baseurl }}/wp-content/uploads/2025/06/Ben_2025_Square-scaled-1600w.jpg 1600w, {{ site.baseurl }}/wp-content/uploads/2025/06/Ben_2025_Square-scaled.jpg 2560w" sizes="(max-width: 448px) calc(100vw - 48px), (max-width: 768px) 400px, 340px" alt="Ben Plowman">
           </div>
           <div>
             <h2 class="gco-coach-name">Ben Plowman</h2>
             <span class="gco-coach-role">Head Coach &amp; Owner</span>
             <p class="gco-coach-bio">Ben played basketball for a decade, and still plays and coaches it now, alongside lifting most days and the occasional run, to stay useful and mobile for as long as possible. Sport taught him how athletic bodies adapt; an Exercise Science degree gave him the framework to explain why.</p>
             <p class="gco-coach-bio"><strong>His coaching is calm and methodical.</strong> He&#8217;ll spot what&#8217;s off in your movement before you feel it, and make sure you understand what you&#8217;re doing and why.</p>
-            <span class="gco-out">Out there</span>
-            <div class="gco-coach-details">
-              <span class="gco-coach-detail">Basketball, playing &amp; coaching</span>
-              <span class="gco-coach-detail">Exercise Science</span>
-              <span class="gco-coach-detail">Built for the long game</span>
-              <span class="gco-coach-detail">Dad</span>
-            </div>
           </div>
         </div>
       </div>
@@ -175,7 +145,6 @@ seo_head: |
   <section class="gco-close">
     <div class="gco-wrap">
       <h2>Come in and tell them your <em>out there.</em></h2>
-      <p class="gco-close-sub">Your first session is half price, and a coach will ask what you&#8217;re training for.</p>
       <a href="{{ site.baseurl }}/first-session/" class="gco-btn">Book your first session, 50% off</a>
     </div>
   </section>

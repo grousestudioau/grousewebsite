@@ -52,11 +52,6 @@ seo_head: |
 .grt .grt-wrap{max-width:1100px!important;margin:0 auto!important;padding:0 40px!important;}
 @media(max-width:768px){.grt .grt-wrap{padding:0 24px!important;}}
 
-.grt .grt-eyebrow{display:inline-block!important;background:var(--orange)!important;color:#fff!important;
-  font-family:"geom-graphic","geom-fb",sans-serif!important;font-weight:600!important;font-size:.78rem!important;
-  letter-spacing:.14em!important;text-transform:uppercase!important;padding:7px 26px 7px 16px!important;
-  clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%)!important;
-  transform:rotate(-1.2deg)!important;margin-bottom:18px!important;}
 .grt .grt-btn{display:inline-block!important;background:var(--orange)!important;color:#fff!important;
   font-size:1rem!important;font-weight:600!important;text-decoration:none!important;padding:15px 32px!important;
   border-radius:var(--r-sm)!important;transition:background .2s!important;}
@@ -79,87 +74,62 @@ seo_head: |
   background-image:url('{{ site.baseurl }}/wp-content/uploads/2025/11/NO3417_SS250_A8_FL18_ISO200-2048x1365.jpg')!important;
   background-size:cover!important;background-position:center top!important;opacity:.18!important;}
 .grt .grt-hero .grt-wrap{position:relative!important;}
-.grt .grt-hero .grt-eyebrow{color:#232639!important;}
-.grt .grt-hero h1{color:#fff!important;margin-bottom:18px!important;max-width:640px!important;}
+.grt .grt-hero h1{color:#fff!important;margin-bottom:18px!important;}
 .grt .grt-hero h1 em{font-style:normal!important;color:var(--orange)!important;}
 .grt .grt-hero-sub{font-size:1.1rem!important;line-height:1.65!important;
-  color:rgba(255,255,255,.7)!important;max-width:500px!important;margin-bottom:32px!important;}
+  color:rgba(255,255,255,.7)!important;margin-bottom:32px!important;}
 .grt .grt-hero-actions{display:flex!important;gap:14px!important;flex-wrap:wrap!important;}
 @media(max-width:768px){.grt .grt-hero{padding:104px 0 56px!important;}
+  .grt .grt-hero h1 br{display:none!important;}
   .grt .grt-hero-actions{flex-direction:column!important;align-items:stretch!important;}
   .grt .grt-hero-actions a{text-align:center!important;}}
 
-/* why */
-.grt .grt-why{background:var(--bg)!important;padding:84px 0!important;border-bottom:1px solid var(--rule)!important;}
-@media(max-width:768px){.grt .grt-why{padding:56px 0!important;}}
-.grt .grt-why-inner{display:grid!important;grid-template-columns:1fr 1fr!important;
-  gap:64px!important;align-items:center!important;}
-@media(max-width:768px){.grt .grt-why-inner{grid-template-columns:1fr!important;gap:40px!important;}}
-.grt .grt-why h2{margin-bottom:12px!important;}
-.grt .grt-why-lede{font-size:1.05rem!important;line-height:1.7!important;color:var(--mid)!important;max-width:460px!important;margin:0 0 28px!important;}
-.grt .grt-why-sub{font-size:1rem!important;color:var(--mid)!important;margin-bottom:28px!important;}
-.grt .grt-why-list{list-style:none!important;margin:0 0 32px!important;padding:0!important;}
-.grt .grt-why-list li{font-size:1rem!important;color:var(--mid)!important;padding:12px 0!important;
-  border-bottom:1px solid var(--rule)!important;display:flex!important;align-items:center!important;gap:12px!important;}
-.grt .grt-why-list li:first-child{border-top:1px solid var(--rule)!important;}
-.grt .grt-why-list li::before{content:''!important;width:6px!important;height:6px!important;
-  border-radius:50%!important;background:var(--orange)!important;flex-shrink:0!important;}
-.grt .grt-why-img{border-radius:var(--r-lg)!important;overflow:hidden!important;aspect-ratio:4/3!important;}
-.grt .grt-why-img img{width:100%!important;height:100%!important;object-fit:cover!important;}
-@media(max-width:768px){.grt .grt-why-img{order:-1!important;}}
-
-/* what */
-.grt .grt-what{background:var(--navy)!important;padding:84px 0!important;}
-@media(max-width:768px){.grt .grt-what{padding:56px 0!important;}}
-.grt .grt-what h2{color:#fff!important;margin-bottom:40px!important;}
-.grt .grt-what-grid{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:12px!important;}
-@media(max-width:768px){.grt .grt-what-grid{grid-template-columns:1fr!important;}}
-.grt .grt-what-item{background:rgba(255,255,255,.05)!important;padding:32px 28px!important;
-  border-radius:var(--r-md)!important;}
-.grt .grt-what-item-title{display:block!important;font-family:"geom-graphic","geom-fb",sans-serif!important;
-  font-size:.95rem!important;font-weight:700!important;text-transform:uppercase!important;letter-spacing:.04em!important;color:#FF8A5C!important;margin-bottom:10px!important;}
-.grt .grt-what-item-desc{font-size:.95rem!important;line-height:1.65!important;
-  color:rgba(255,255,255,.6)!important;}
-
-/* pricing */
-.grt .grt-pricing{background:var(--bg-warm)!important;padding:84px 0!important;border-bottom:1px solid var(--rule)!important;}
+/* rates */
+.grt .grt-pricing{background:var(--bg-warm)!important;padding:64px 0 84px!important;}
 @media(max-width:768px){.grt .grt-pricing{padding:56px 0!important;}}
-.grt .grt-pricing h2{margin-bottom:8px!important;}
-.grt .grt-pricing-sub{font-size:1rem!important;color:var(--mid)!important;margin-bottom:40px!important;}
+.grt .grt-pricing h2{margin-bottom:28px!important;}
 .grt .grt-pricing-grid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:16px!important;}
 @media(max-width:768px){.grt .grt-pricing-grid{grid-template-columns:1fr!important;}}
 .grt .grt-price-card{background:var(--navy)!important;border-radius:var(--r-md)!important;
-  padding:40px 32px!important;color:#fff!important;display:flex!important;flex-direction:column!important;}
+  padding:36px 32px 26px!important;color:#fff!important;}
+@media(max-width:768px){.grt .grt-price-card{padding:28px 24px 18px!important;}}
 .grt .grt-price-tier{display:block!important;font-size:.72rem!important;font-weight:600!important;
   letter-spacing:.15em!important;text-transform:uppercase!important;
-  color:rgba(255,255,255,.45)!important;margin-bottom:14px!important;}
+  color:rgba(255,255,255,.7)!important;margin-bottom:14px!important;}
 .grt .grt-price-amount{font-family:"geom-graphic","geom-fb",sans-serif!important;font-size:2.7rem!important;
-  font-weight:700!important;line-height:1!important;color:#fff!important;margin-bottom:4px!important;}
-.grt .grt-price-basis{display:block!important;font-size:.85rem!important;
-  color:rgba(255,255,255,.4)!important;margin-bottom:10px!important;}
-.grt .grt-price-note{font-size:.95rem!important;color:rgba(255,255,255,.6)!important;
-  line-height:1.6!important;margin-bottom:26px!important;}
-.grt .grt-price-features{list-style:none!important;margin:0 0 30px!important;padding:0!important;flex:1!important;}
-.grt .grt-price-features li{font-size:.95rem!important;color:rgba(255,255,255,.65)!important;
-  padding:10px 0!important;border-bottom:1px solid rgba(255,255,255,.08)!important;
-  display:flex!important;align-items:center!important;gap:10px!important;}
-.grt .grt-price-features li:last-child{border-bottom:none!important;}
-.grt .grt-price-features li::before{content:''!important;width:5px!important;height:5px!important;
-  border-radius:50%!important;background:var(--orange)!important;flex-shrink:0!important;}
-.grt .grt-price-card .grt-btn{text-align:center!important;}
+  font-weight:700!important;line-height:1!important;color:#fff!important;margin-bottom:6px!important;}
+.grt .grt-price-basis{display:block!important;font-size:.95rem!important;
+  color:rgba(255,255,255,.7)!important;margin-bottom:16px!important;}
+.grt .grt-price-features{list-style:none!important;margin:0!important;padding:0!important;}
+.grt .grt-price-features li{font-size:.95rem!important;color:rgba(255,255,255,.7)!important;
+  padding:10px 0!important;border-top:1px solid rgba(255,255,255,.12)!important;}
+
+/* what you get */
+.grt .grt-what{background:var(--bg)!important;padding:84px 0!important;}
+.grt .grt-what-grid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:64px!important;}
+@media(max-width:768px){.grt .grt-what{padding:56px 0!important;}
+  .grt .grt-what-grid{grid-template-columns:1fr!important;gap:28px!important;}}
+.grt .grt-what-lede{font-size:1.05rem!important;color:var(--mid)!important;margin:12px 0 28px!important;}
+.grt .grt-what-img{border-radius:var(--r-lg)!important;overflow:hidden!important;aspect-ratio:4/3!important;}
+.grt .grt-what-img img{width:100%!important;height:100%!important;object-fit:cover!important;}
+.grt .grt-what-list{list-style:none!important;margin:0!important;padding:0!important;}
+.grt .grt-what-list li{font-size:1rem!important;line-height:1.6!important;color:var(--mid)!important;padding:16px 0!important;}
+.grt .grt-what-list li+li{border-top:1px solid var(--rule)!important;}
+.grt .grt-what-list li:first-child{padding-top:0!important;}
+.grt .grt-what-list li:last-child{padding-bottom:0!important;}
+.grt .grt-what-list strong{display:block!important;font-family:"geom-graphic","geom-fb",sans-serif!important;font-size:.95rem!important;
+  font-weight:700!important;text-transform:uppercase!important;letter-spacing:.02em!important;color:var(--navy)!important;margin-bottom:4px!important;}
 
 /* close */
-.grt .grt-close{background:var(--bg)!important;padding:84px 0!important;text-align:center!important;}
-.grt .grt-close h2{max-width:520px!important;margin:0 auto 12px!important;}
+.grt .grt-close{background:var(--bg-warm)!important;padding:84px 0!important;text-align:center!important;}
+.grt .grt-close h2{text-wrap:balance!important;margin:0 0 12px!important;}
 .grt .grt-close-sub{font-size:1.05rem!important;color:var(--mid)!important;
-  max-width:400px!important;margin:0 auto 32px!important;}
+  margin:0 0 32px!important;}
 .grt .grt-close-actions{display:flex!important;gap:14px!important;
   justify-content:center!important;flex-wrap:wrap!important;}
 @media(max-width:768px){.grt .grt-close{padding:56px 0!important;}
   .grt .grt-close-actions{flex-direction:column!important;align-items:stretch!important;}
   .grt .grt-close-actions a{text-align:center!important;}}
-/* no ring or dot bullets: rows are divided by hairlines (Josh, 23 Dec 2026) */
-.grt .grt-why-list li::before,.grt .grt-price-features li::before{display:none!important;}
 </style>
 
 <div class="grt">
@@ -168,61 +138,11 @@ seo_head: |
   <section class="grt-hero">
     <div class="grt-hero-bg"></div>
     <div class="grt-wrap">
-      <span class="grt-eyebrow">Rent the Studio</span>
-      <h1>Train your clients<br>in a <em>private studio.</em></h1>
-      <p class="grt-hero-sub">A well-equipped private studio in Hawthorn East, bookable by the hour. Bring your clients and keep everything you earn.</p>
+      <h1>Train your clients <br>in a <em>private studio.</em></h1>
+      <p class="grt-hero-sub">A well-equipped private studio in Hawthorn East, bookable by the hour.</p>
       <div class="grt-hero-actions">
-        <a href="tel:+61433064811" class="grt-btn">Call Josh to book a tour</a>
+        <a href="tel:+61433064811" class="grt-btn">Call Josh to book a free tour</a>
         <a href="mailto:hello@grousestudio.au" class="grt-btn-ghost">Email us</a>
-      </div>
-    </div>
-  </section>
-
-  
-  <section class="grt-why">
-    <div class="grt-wrap">
-      <div class="grt-why-inner">
-        <div>
-          <h2>A space built for trainers.</h2>
-          <p class="grt-why-lede">The gear&#8217;s here when you book and the floor is yours. Suitable for PT, semi-private and small group work.</p>
-          <a href="tel:+61433064811" class="grt-btn">Book a free tour</a>
-        </div>
-        <div class="grt-why-img">
-          <img width="2560" height="1707" decoding="async" src="{{ site.baseurl }}/wp-content/uploads/2025/11/NO08009_SS60_A2.8_FL28_ISO1000-1-scaled.jpg" srcset="{{ site.baseurl }}/wp-content/uploads/2025/11/NO08009_SS60_A2.8_FL28_ISO1000-1-scaled-640w.jpg 640w, {{ site.baseurl }}/wp-content/uploads/2025/11/NO08009_SS60_A2.8_FL28_ISO1000-1-scaled-1080w.jpg 1080w, {{ site.baseurl }}/wp-content/uploads/2025/11/NO08009_SS60_A2.8_FL28_ISO1000-1-scaled-1600w.jpg 1600w, {{ site.baseurl }}/wp-content/uploads/2025/11/NO08009_SS60_A2.8_FL28_ISO1000-1-scaled.jpg 2560w" sizes="(max-width: 767px) 342px, 478px" alt="Inside Grouse Studio">
-        </div>
-      </div>
-    </div>
-  </section>
-
-  
-  <section class="grt-what">
-    <div class="grt-wrap">
-      <h2>Everything you need to run your sessions.</h2>
-      <div class="grt-what-grid">
-        <div class="grt-what-item">
-          <span class="grt-what-item-title">Full strength setup</span>
-          <p class="grt-what-item-desc">Racks, barbells, dumbbells, kettlebells, sleds and conditioning gear, kept clean and maintained.</p>
-        </div>
-        <div class="grt-what-item">
-          <span class="grt-what-item-title">Private and quiet</span>
-          <p class="grt-what-item-desc">Good for beginners, older clients, rehab work, and anyone who trains better without a crowd.</p>
-        </div>
-        <div class="grt-what-item">
-          <span class="grt-what-item-title">Your slot is yours</span>
-          <p class="grt-what-item-desc">Run your session the way you planned it.</p>
-        </div>
-        <div class="grt-what-item">
-          <span class="grt-what-item-title">Book as you go</span>
-          <p class="grt-what-item-desc">Use the hours that suit your schedule. No lock-in contract.</p>
-        </div>
-        <div class="grt-what-item">
-          <span class="grt-what-item-title">Your rates, your clients</span>
-          <p class="grt-what-item-desc">You keep 100% of your client revenue. We charge for the space only.</p>
-        </div>
-        <div class="grt-what-item">
-          <span class="grt-what-item-title">26 Victoria Rd, Hawthorn East</span>
-          <p class="grt-what-item-desc">Easy to reach, and parking&#8217;s simple.</p>
-        </div>
       </div>
     </div>
   </section>
@@ -230,8 +150,7 @@ seo_head: |
   
   <section class="grt-pricing">
     <div class="grt-wrap">
-      <h2>Simple rates.</h2>
-      <p class="grt-pricing-sub">Pay for the hours you use.</p>
+      <h2>Rental rates.</h2>
       <div class="grt-pricing-grid">
 
         <div class="grt-price-card">
@@ -241,9 +160,7 @@ seo_head: |
           <ul class="grt-price-features">
             <li>Up to 4 clients</li>
             <li>Shared use, may run alongside another booking</li>
-            <li>Book as you go</li>
           </ul>
-          <a href="tel:+61433064811" class="grt-btn">Book a tour</a>
         </div>
 
         <div class="grt-price-card">
@@ -251,13 +168,35 @@ seo_head: |
           <div class="grt-price-amount">$70</div>
           <span class="grt-price-basis">per hour, 1 hour minimum</span>
           <ul class="grt-price-features">
-            <li>The whole studio, privately</li>
             <li>Required for 5+ clients</li>
+            <li>The whole studio, privately</li>
             <li>Group training, workshops, seminars</li>
           </ul>
-          <a href="tel:+61433064811" class="grt-btn">Book a tour</a>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="grt-what">
+    <div class="grt-wrap">
+      <div class="grt-what-grid">
+        <div>
+          <h2>What you get.</h2>
+          <p class="grt-what-lede">Suitable for PT, semi-private and small group work.</p>
+          <div class="grt-what-img">
+            <img width="2560" height="1707" decoding="async" src="{{ site.baseurl }}/wp-content/uploads/2025/11/NO08009_SS60_A2.8_FL28_ISO1000-1-scaled.jpg" srcset="{{ site.baseurl }}/wp-content/uploads/2025/11/NO08009_SS60_A2.8_FL28_ISO1000-1-scaled-640w.jpg 640w, {{ site.baseurl }}/wp-content/uploads/2025/11/NO08009_SS60_A2.8_FL28_ISO1000-1-scaled-1080w.jpg 1080w, {{ site.baseurl }}/wp-content/uploads/2025/11/NO08009_SS60_A2.8_FL28_ISO1000-1-scaled-1600w.jpg 1600w, {{ site.baseurl }}/wp-content/uploads/2025/11/NO08009_SS60_A2.8_FL28_ISO1000-1-scaled.jpg 2560w" sizes="(max-width: 767px) 342px, 478px" alt="Inside Grouse Studio">
+          </div>
+        </div>
+        <ul class="grt-what-list">
+          <li><strong>Full strength setup</strong> Racks, barbells, dumbbells, kettlebells, sleds and conditioning gear, kept clean and maintained.</li>
+          <li><strong>Private and quiet</strong> Good for beginners, older clients, rehab work, and anyone who trains better without a crowd.</li>
+          <li><strong>Your slot is yours</strong> Run your session the way you planned it.</li>
+          <li><strong>Book as you go</strong> Use the hours that suit your schedule. No lock-in contract.</li>
+          <li><strong>Your rates, your clients</strong> You keep 100% of your client revenue. We charge for the space only.</li>
+          <li><strong>26 Victoria Rd, Hawthorn East</strong> Easy to reach, and parking&#8217;s simple.</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -269,7 +208,7 @@ seo_head: |
       <p class="grt-close-sub">A 15-minute walk-through, with no obligation.</p>
       <div class="grt-close-actions">
         <a href="tel:+61433064811" class="grt-btn">Call Josh on 0433 064 811</a>
-        <a href="mailto:hello@grousestudio.au" class="grt-btn-outline">Send an email</a>
+        <a href="mailto:hello@grousestudio.au" class="grt-btn-outline">Email us</a>
       </div>
     </div>
   </section>

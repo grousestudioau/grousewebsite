@@ -1,0 +1,13 @@
+<script>
+document.querySelectorAll('.gal').forEach(function(row){
+  var track=row.querySelector('.gal-track'),btns=row.querySelectorAll('.gal-nav button');
+  function ends(){
+    btns[0].setAttribute('aria-disabled',track.scrollLeft<4);
+    btns[1].setAttribute('aria-disabled',track.scrollLeft>track.scrollWidth-track.clientWidth-4);
+  }
+  btns.forEach(function(b,i){b.addEventListener('click',function(){track.scrollBy({left:(i?.9:-.9)*track.clientWidth})})});
+  track.addEventListener('scroll',ends,{passive:true});
+  window.addEventListener('resize',ends);
+  ends();
+});
+</script>
