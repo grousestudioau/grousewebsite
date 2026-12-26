@@ -42,7 +42,6 @@ seo_head: |
 .gsp p{margin:0!important;}
 #main .gsp .gsp-wrap{max-width:1100px!important;margin:0 auto!important;padding:0 40px!important;}
 @media(max-width:768px){#main .gsp .gsp-wrap{padding:0 24px!important;}}
-#main .gsp .gsp-col{max-width:1100px!important;margin:0 auto!important;}
 
 .gsp .gsp-plate{display:inline-block!important;background:var(--navy)!important;color:var(--bg)!important;
   font-family:"geom-graphic","geom-fb",sans-serif!important;font-weight:600!important;font-size:.78rem!important;
@@ -57,40 +56,22 @@ seo_head: |
 /* hero */
 .gsp .gsp-hero{background:var(--navy)!important;padding:116px 0 72px!important;}
 .gsp .gsp-hero .gsp-plate{background:var(--orange)!important;color:#fff!important;}
-.gsp .gsp-hero h1{color:#fff!important;margin-bottom:22px!important;max-width:720px!important;}
+.gsp .gsp-hero h1{color:#fff!important;}
 .gsp .gsp-hero h1 em{font-style:normal!important;color:var(--orange)!important;}
-.gsp .gsp-hero-intro{font-size:1.15rem!important;line-height:1.65!important;
-  color:rgba(255,255,255,.7)!important;max-width:580px!important;}
 @media(max-width:768px){.gsp .gsp-hero{padding:104px 0 56px!important;}}
 
 /* beliefs */
 .gsp .gsp-beliefs{background:var(--bg)!important;padding:84px 0!important;}
 @media(max-width:768px){.gsp .gsp-beliefs{padding:56px 0!important;}}
-.gsp .gsp-belief{padding:56px 0!important;border-bottom:1px solid var(--rule)!important;}
-.gsp .gsp-belief:first-child{padding-top:0!important;}
-.gsp .gsp-belief:last-child{border-bottom:none!important;padding-bottom:0!important;}
-.gsp .gsp-belief-num{display:block!important;font-family:'Rajdhani',sans-serif!important;
-  font-size:.78rem!important;font-weight:500!important;letter-spacing:.1em!important;text-transform:uppercase!important;
-  color:#FF6633!important;margin-bottom:14px!important;}
-.gsp .gsp-belief h2{font-size:clamp(1.5rem,2.7vw,2.1rem)!important;margin-bottom:20px!important;}
-.gsp .gsp-belief-body{font-size:1.05rem!important;line-height:1.75!important;
-  color:var(--mid)!important;margin-bottom:18px!important;}
-.gsp .gsp-belief-body:last-child{margin-bottom:0!important;}
-.gsp .gsp-belief-body strong{color:var(--navy)!important;font-weight:600!important;}
-.gsp .gsp-pullquote{border-left:3px solid var(--orange)!important;
-  padding:2px 0 2px 24px!important;margin:28px 0!important;}
-.gsp .gsp-pullquote p{font-family:"geom-graphic","geom-fb",sans-serif!important;text-transform:uppercase!important;
-  font-size:clamp(1.15rem,1.9vw,1.4rem)!important;font-weight:700!important;
-  line-height:1.35!important;color:var(--navy)!important;}
-
-/* beliefs as cards (23 Dec 2026) */
 .gsp .gsp-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px!important;}
-@media(max-width:768px){.gsp .gsp-grid{grid-template-columns:minmax(0,1fr)!important;gap:12px!important;}}
-.gsp .gsp-grid .gsp-belief,.gsp .gsp-grid .gsp-belief:first-child,.gsp .gsp-grid .gsp-belief:last-child{background:#fff!important;border:1px solid rgba(45,48,71,.14)!important;border-radius:4px!important;padding:32px!important;}
-@media(max-width:768px){.gsp .gsp-grid .gsp-belief,.gsp .gsp-grid .gsp-belief:first-child,.gsp .gsp-grid .gsp-belief:last-child{padding:24px!important;}}
-.gsp .gsp-grid .gsp-belief h2{font-size:clamp(1.3rem,2.1vw,1.6rem)!important;margin-bottom:14px!important;}
-.gsp .gsp-grid .gsp-belief-body{font-size:1rem!important;line-height:1.7!important;margin:0!important;}
-.gsp .gsp-beliefs .gsp-pullquote{margin:48px 0 0!important;max-width:720px!important;}
+.gsp .gsp-belief{background:#fff!important;border:1px solid var(--rule)!important;border-radius:4px!important;padding:32px!important;}
+@media(max-width:768px){.gsp .gsp-grid{grid-template-columns:minmax(0,1fr)!important;gap:12px!important;}
+  .gsp .gsp-belief{padding:24px!important;}}
+.gsp .gsp-beliefs h2{font-size:clamp(1.3rem,2.1vw,1.6rem)!important;text-wrap:balance!important;margin-bottom:14px!important;}
+.gsp .gsp-beliefs p{font-size:1rem!important;line-height:1.7!important;color:var(--mid)!important;}
+.gsp .gsp-beliefs strong{color:var(--navy)!important;font-weight:600!important;}
+.gsp .gsp-ask{margin-top:56px!important;}
+.gsp .gsp-ask p{font-size:1.1rem!important;}
 
 /* creed */
 .gsp .gsp-creed{position:relative!important;overflow:hidden!important;background:var(--navy)!important;padding:110px 0!important;text-align:center!important;}
@@ -105,13 +86,11 @@ seo_head: |
 
 /* close */
 .gsp .gsp-close{background:var(--bg-warm)!important;padding:84px 0!important;
-  text-align:center!important;border-top:1px solid var(--rule)!important;}
+  text-align:center!important;}
 @media(max-width:768px){.gsp .gsp-close{padding:56px 0!important;}}
 .gsp .gsp-close h2{font-size:clamp(1.5rem,2.7vw,2.1rem)!important;
-  max-width:640px!important;margin:0 auto 16px!important;}
+  max-width:640px!important;text-wrap:balance!important;margin:0 auto 32px!important;}
 .gsp .gsp-close h2 em{font-style:normal!important;color:var(--orange)!important;}
-.gsp .gsp-close-sub{font-size:1.05rem!important;color:var(--mid)!important;line-height:1.6!important;
-  max-width:480px!important;margin:0 auto 32px!important;}
 @media(max-width:768px){.gsp .gsp-close .gsp-btn{width:100%!important;max-width:400px!important;}}
 </style>
 
@@ -122,7 +101,6 @@ seo_head: |
     <div class="gsp-wrap">
       <span class="gsp-plate">Philosophy</span>
       <h1>Strength has to go<br><em>somewhere.</em></h1>
-      <p class="gsp-hero-intro">Grouse is built on a few convictions about training.</p>
     </div>
   </section>
 
@@ -132,32 +110,29 @@ seo_head: |
       <div class="gsp-grid">
 
         <div class="gsp-belief">
-          <span class="gsp-belief-num">01</span>
           <h2>Every goal lives outside the gym.</h2>
-          <p class="gsp-belief-body">A first 5k, a trek you&#8217;ve talked about for years, a Spartan with your mates, keeping up with your kids. You go and do it out there. <strong>Think of this place as basecamp</strong>, where you get ready.</p>
+          <p>A first 5k, a trek you&#8217;ve talked about for years, a Spartan with your mates, keeping up with your kids. You go and do it out there. <strong>Think of this place as basecamp</strong>, where you get ready.</p>
         </div>
 
         <div class="gsp-belief">
-          <span class="gsp-belief-num">02</span>
           <h2>Consistency wins.</h2>
-          <p class="gsp-belief-body">Three times a week, every week, for two years builds something no short program can. <strong>The body responds to repeated stimulus over time</strong>, and the Strength Loop is built around that.</p>
+          <p>Three times a week, every week, for two years builds something no short program can. <strong>The body responds to repeated stimulus over time</strong>, and the Strength Loop is built around that.</p>
         </div>
 
         <div class="gsp-belief">
-          <span class="gsp-belief-num">03</span>
           <h2>You already know what to do.</h2>
-          <p class="gsp-belief-body">Move regularly, sleep enough, eat in a way that supports your life, manage your stress. None of it&#8217;s a secret. <strong>Our job is to make it easier to keep doing it.</strong></p>
+          <p>Move regularly, sleep enough, eat in a way that supports your life, manage your stress. None of it&#8217;s a secret. <strong>Our job is to make it easier to keep doing it.</strong></p>
         </div>
 
         <div class="gsp-belief">
-          <span class="gsp-belief-num">04</span>
           <h2>Physique is a side effect.</h2>
-          <p class="gsp-belief-body">Train consistently, sleep well, eat to support your body, and you&#8217;ll tend to look better. <strong>When training is for something you want to do</strong>, the way you look sorts itself out.</p>
+          <p>Train consistently, sleep well, eat to support your body, and you&#8217;ll tend to look better. <strong>When training is for something you want to do</strong>, the way you look sorts itself out.</p>
         </div>
 
       </div>
-      <div class="gsp-pullquote">
-        <p>What&#8217;s your out there? Every member has an answer. If you don&#8217;t yet, we&#8217;ll help you find one.</p>
+      <div class="gsp-ask">
+        <h2>What&#8217;s your out there?</h2>
+        <p>Every member has an answer. If you don&#8217;t yet, we&#8217;ll help you find one.</p>
       </div>
     </div>
   </section>
@@ -175,7 +150,6 @@ seo_head: |
   <section class="gsp-close">
     <div class="gsp-wrap">
       <h2>Come in, even on the days you&#8217;d rather not.</h2>
-      <p class="gsp-close-sub">Your first session is half price. Come train once and see if it&#8217;s for you.</p>
       <a href="{{ site.baseurl }}/first-session/" class="gsp-btn">Book your first session, 50% off</a>
     </div>
   </section>

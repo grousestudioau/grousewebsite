@@ -1,0 +1,23 @@
+<script>
+document.querySelectorAll('.gal').forEach(function(row){
+  var track=row.querySelector('.gal-track'),btns=row.querySelectorAll('.gal-nav button');
+  function ends(){
+    btns[0].setAttribute('aria-disabled',track.scrollLeft<4);
+    btns[1].setAttribute('aria-disabled',track.scrollLeft>track.scrollWidth-track.clientWidth-4);
+  }
+  // Next: the first photo not seen whole yet comes to the front. Previous: as many as fit ahead of the front one.
+  function go(next){
+    var box=track.getBoundingClientRect(),start=box.left+parseFloat(getComputedStyle(track).paddingLeft),
+      at=[].map.call(track.children,function(c){return c.getBoundingClientRect()}),
+      front=at.findIndex(function(r){return r.left>start-4}),to;
+    if(front<0)front=at.length-1;
+    if(next){to=at.findIndex(function(r,i){return i>front&&r.right>box.right+1});if(to<0)to=at.length-1}
+    else{to=Math.max(front-1,0);while(to&&at[front-1].right-at[to-1].left<=box.right-start+1)to--}
+    track.scrollBy({left:at[to].left-start});
+  }
+  btns.forEach(function(b,i){b.addEventListener('click',function(){go(i)})});
+  track.addEventListener('scroll',ends,{passive:true});
+  window.addEventListener('resize',ends);
+  ends();
+});
+</script>

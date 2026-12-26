@@ -52,13 +52,13 @@ Three families, three jobs.
 
 - **Display — `geom-graphic`** (Adobe Fonts), weights 600/700. `h1, h2, h3` and
   `.signplate` only.
-- **Body — `Barlow`**, 400/500/600 + italic 400. Stack:
-  `'Barlow', -apple-system, sans-serif`.
+- **Body: `GrouseText`** (the app's font, since 23 Dec 2026), 400 and 500, with 500
+  used for bold, self-hosted in `_includes/fonts.html`. Barlow is the fallback.
 - **Labels — `Rajdhani`** (the app's label face), SemiBold for 400 to 600
   and Bold for 700, self-hosted in `_includes/fonts.html` with
   `size-adjust: 108%` so it keeps the cap height of the Space Mono it
-  replaced (Dec 2026). Class `.mono`: uppercase, tracked. Instrument labels,
-  coordinates, HUD, eyebrows. Its figures differ in width, so not for numbers
+  replaced (Dec 2026). Class `.mono`: uppercase, tracked. For labels of
+  one to three words; a sentence is never in capitals. Its figures differ in width, so not for numbers
   read down a column.
 
 `geom-graphic` is a Typekit/Adobe Fonts webfont — it needs a reachable kit link.
@@ -93,8 +93,9 @@ Rajdhani with tracking. Do not set prose below 15px.
 
 ## Layout
 
-- **Container:** 1200px max (1280px for full-bleed/topo sections).
-- **Side padding:** 26px.
+- **Container:** 1100px max, the header and footer included (1280px for
+  full-bleed/topo sections).
+- **Side padding:** 40px, 24px on a phone.
 - **Reading column:** 560px. Short measures — 420px for callouts.
 - **Hero padding:** `14vh 26px`.
 - **Alignment:** left by default. Centred only where it earns it.
@@ -136,16 +137,32 @@ proves impossible natively — not before.
 
 ## Components
 
-- **Buttons:** orange fill, white text, 3px radius.
-- **Cards:** white, 4px radius, `--hairline` border.
+- **Buttons:** orange fill, white text, 3px radius. A section has one filled button,
+  for what most people should press; the rest are outlined, the same size. Two equal
+  choices (two coaches, two prices) look the same unless the words recommend one. The
+  header's booking button is an outline while the page's own button is on the first
+  screen, and fills once you scroll past it.
+- **Cards:** white, 4px radius, `--hairline` border. No orange tab: that belongs to the
+  pinned notes on the home page's trail. A card that goes somewhere is one link
+  (`.card-link` in `assets/css/grouse.css`): the heading holds the link, an orange
+  arrow marks it, and there's no Read more line.
 - **Dark sections:** navy / navy-deep for emphasis moments (hero, closing CTA).
 - **Signplate:** navy bg, paper text, geom-graphic 600 — the wayfinding marker.
-- **HUD:** fixed instrument, bottom-left (`22px`), `z-index: 80`, mono.
 - **Eyebrows and signplates:** Rajdhani, uppercase, tracked. Rare, as in the app:
   only where it adds something the heading under it doesn't say (Josh, 23 Dec
   2026: a plate that repeats its title is a problem). The home page's trail
-  plates are the exception.
+  plates are the exception. On the other pages only Memberships and Philosophy have
+  one, because it's the page's name and the heading doesn't say it.
 - **Lists:** rows divided by hairlines, no ring or dot bullets (Josh, 23 Dec 2026:
-  "lame and generic").
+  "lame and generic"). Steps in order get 1, 2, 3, with no leading zero, and only where
+  the order needs saying (First session). Reasons and points get no numbers.
 - **Questions:** each question a white card with a hairline edge that opens to its
   answer (`details.faq-card`, styles in `assets/css/grouse.css`).
+- **Photo rows:** `.gal`, with `_includes/photo-rows.html`. You swipe on a phone; a mouse
+  or the keyboard gets two arrows that grey out at the ends. The next photo shows at the
+  edge. See the gym and Grouse Games use it.
+- **How a page ends:** a heading and one button. No sentence repeats the offer, because
+  the button says 50% off.
+- **Orange words in a heading** stay on one line, and the heading shrinks to fit down to
+  320px. A hero hides what runs off its edge, so a check for sideways scrolling misses it.
+- **One word for one thing:** schedule, not timetable. Blog, not Journal.

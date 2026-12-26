@@ -54,6 +54,10 @@ credential helper). Don't share tokens, and don't commit them.
 - **Build** → see *This repo* below for the stack and deploy.
 - **Design** → `.claude/DESIGN.md` is the system. The page is the source of
   truth; if the doc and the page disagree, the page wins and the doc is stale.
+- **What goes on a page** → `.claude/skills/ui-rules/SKILL.md`: what stays, what
+  comes off and what to check before shipping. It comes from the list Josh sent on
+  26 Dec 2026. Claude Code loads it by itself. The SISU repo has the same file:
+  change one, copy it to the other.
 - **Speak** → `.claude/VOICE.md` governs every public word. Hard bans: no em
   dashes, no antithesis / corrective negation, no rule of three, no negative
   parallelism, no performed enthusiasm. The repair when a line fails is
@@ -94,7 +98,7 @@ so both of us produce the same thing.
   locally beyond Jekyll if you want to preview.
 - **Look:** Grouse "Adventurer" system (`.claude/DESIGN.md`). Light ground
   (paper `#f4f1ea`), navy `#2d3047` base, orange `#ff6633` as accent only — never
-  flooded. Type: `geom-graphic` (display) / Barlow (body) / Rajdhani (labels, the app's label face; Space Mono retired Dec 2026).
+  flooded. Type: `geom-graphic` (display) / GrouseText (body, the app's font, with Barlow behind it) / Rajdhani (labels, the app's label face; Space Mono retired Dec 2026).
   Topographic contour texture, grain overlay, 3–4px radius (hard-edged on
   purpose). Motion is CSS + `IntersectionObserver`; reduced-motion is handled and
   must stay handled.

@@ -28,7 +28,16 @@
   var t=document.querySelector('.site-header__toggle'),n=document.getElementById('site-nav');
   if(t&&n){t.addEventListener('click',function(){var open=n.classList.toggle('is-open');document.body.classList.toggle('nav-open',open);t.setAttribute('aria-expanded',open?'true':'false')})}
   var hdr=document.querySelector('.site-header');
-  if(hdr){var onScroll=function(){hdr.classList.toggle('is-scrolled',window.scrollY>10)};onScroll();window.addEventListener('scroll',onScroll,{passive:true})}
+  if(hdr){
+    // The page's own orange buttons. While one is on screen the header's is an outline (assets/css/grouse.css).
+    var own=[].filter.call(document.querySelectorAll('#main a,#main button'),function(b){return getComputedStyle(b).backgroundColor==='rgb(255, 102, 51)'});
+    var onScroll=function(){
+      hdr.classList.toggle('is-scrolled',window.scrollY>10);
+      hdr.classList.toggle('button-in-view',own.some(function(b){var r=b.getBoundingClientRect();return r.width>0&&r.bottom>hdr.offsetHeight&&r.top<window.innerHeight}));
+    };
+    onScroll();hdr.classList.add('is-ready');
+    window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);
+  }
 })();
 </script>
 </body>
