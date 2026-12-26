@@ -33,7 +33,7 @@
     var own=[].filter.call(document.querySelectorAll('#main a,#main button'),function(b){return getComputedStyle(b).backgroundColor==='rgb(255, 102, 51)'});
     var onScroll=function(){
       hdr.classList.toggle('is-scrolled',window.scrollY>10);
-      hdr.classList.toggle('has-btn',own.some(function(b){var r=b.getBoundingClientRect();return r.width>0&&r.bottom>hdr.offsetHeight&&r.top<window.innerHeight}));
+      hdr.classList.toggle('button-in-view',own.some(function(b){var r=b.getBoundingClientRect();return r.width>0&&r.bottom>hdr.offsetHeight&&r.top<window.innerHeight}));
     };
     onScroll();hdr.classList.add('is-ready');
     window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);

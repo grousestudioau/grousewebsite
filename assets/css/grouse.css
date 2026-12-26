@@ -31,11 +31,12 @@ html,body{overflow-x:clip}
 
 /* Header (26 Dec 2026). One filled button in view: while one of the page's own orange buttons is on
    screen the booking button is an outline, and it fills when there isn't one (the script in
-   _layouts/default.html adds has-btn). Until that script has run, the pages that open on a button
+   _layouts/default.html adds button-in-view; a name with "-btn" in it
+   takes the button padding below 400px). Until that script has run, the pages that open on a button
    or the contact form start as an outline. Same box either way. On a phone the button is inside the
    menu, which covers the page, so it stays filled. */
 @media (min-width:961px){
-.site-header.has-btn .site-nav__cta:not(:hover),
+.site-header.button-in-view .site-nav__cta:not(:hover),
 body.page:has(section[class$="hero"] a[class*="btn"],.gct-form) .site-header:not(.is-ready) .site-nav__cta:not(:hover),
 body.error404 .site-header:not(.is-ready) .site-nav__cta:not(:hover){background:transparent;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .45)}
 }
