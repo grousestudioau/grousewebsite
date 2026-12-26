@@ -14,7 +14,7 @@ Josh sent these on 26 December 2026 and they were applied to every page of both 
 1. **Every answer to a buyer's or parent's question:** what it is, who it's for, ages, days, times, price, where, what happens the first time, who coaches, how to stop or pause, questions, reviews, sources.
 2. **Josh's and Ben's own words**, reviews, signed articles and legal pages. A sentence that repeats another on the page can go. New wording only in labels, plain headings, links and buttons.
 3. **Prices, dates, times, phone, address, form fields and where a form sends, links, redirects, titles, descriptions, structured data.** Change one only because the fact changed.
-4. **The brand's own devices:** Grouse's contour lines, trail, plates on the home page, compass and photo walk. SISU's stripe, planner and one orange word a heading.
+4. **The brand's own devices:** Grouse's contour lines, trail, plates on the home page, compass and photo walk. SISU's stripe, planner and one orange word a heading. A picture or an icon that says something the words don't stays too: words and repeats go first. (Josh on the app's first pass, 26 December: it "removed a few things that made it more visually appealing".)
 5. **Small labels in capitals, up to three words.** Anything longer is body text in sentence case.
 
 ## Goes
